@@ -19,7 +19,12 @@ from backend.quiz_service import QuizService
 from database.db_manager import DatabaseManager
 from model.predict import IntentPredictor
 from model.qa_predictor import QASemanticPredictor
-from model.rag_retriever import FAISS_INDEX_PATH, KNOWLEDGE_CHUNKS_PATH, HybridRAGRetriever
+from model.rag_retriever import (
+    EMBEDDINGS_PATH,
+    FAISS_INDEX_PATH,
+    KNOWLEDGE_CHUNKS_PATH,
+    HybridRAGRetriever,
+)
 from model.vocabulary import preprocess_turkish_text
 
 
@@ -47,7 +52,7 @@ def test_unified_dataset_and_reports_exist():
     assert config.MODEL_PATH.exists()
     assert (config.MODEL_DIR / "qa_matcher.pth").exists()
     assert KNOWLEDGE_CHUNKS_PATH.exists()
-    assert FAISS_INDEX_PATH.exists()
+    assert EMBEDDINGS_PATH.exists() or FAISS_INDEX_PATH.exists()
     assert config.TRAINING_RESULTS_PATH.exists()
     assert (config.REPORTS_DIR / "qa_evaluation_results.json").exists()
     assert (config.REPORTS_DIR / "rag_evaluation_results.json").exists()

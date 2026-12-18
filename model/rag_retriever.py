@@ -26,14 +26,18 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 import config
-import faiss
-faiss.omp_set_num_threads(1)
+try:
+    import faiss
+    faiss.omp_set_num_threads(1)
+except ImportError:
+    faiss = None
 from model.qa_predictor import _extract_content_tokens
 from model.vocabulary import turkish_lower
 
 LOCAL_E5_DIR = config.MODEL_DIR / "local_e5_small"
 KNOWLEDGE_CHUNKS_PATH = config.DATA_DIR / "knowledge_chunks.json.gz"
 FAISS_INDEX_PATH = config.DATA_DIR / "knowledge_index.faiss"
+EMBEDDINGS_PATH = config.DATA_DIR / "knowledge_embeddings.npy"
 
 SCIENCE_TERMS: Set[str] = {
     "biruni", "farabi", "harizmi", "harezmi", "ibn", "sina", "ali kuşçu", "piri reis",
@@ -88,14 +92,17 @@ class HybridRAGRetriever:
         chunks_path: Optional[Path] = None,
         index_path: Optional[Path] = None,
         embed_model_dir: Optional[Path] = None,
+        embeddings_path: Optional[Path] = None,
     ):
         self.chunks_path = Path(chunks_path or KNOWLEDGE_CHUNKS_PATH)
         self.index_path = Path(index_path or FAISS_INDEX_PATH)
+        self.embeddings_path = Path(embeddings_path or EMBEDDINGS_PATH)
         self.embed_model_dir = Path(embed_model_dir or LOCAL_E5_DIR)
         self.device_str = "mps" if config.get_device().type == "mps" else "cpu"
 
         self.chunks: List[Dict] = []
         self.index = None
+        self.embeddings: Optional[np.ndarray] = None
         self.embedder: Optional[SentenceTransformer] = None
         self.bm25: Optional[BM25Okapi] = None
         self.chunk_search_texts: List[str] = []
@@ -103,7 +110,7 @@ class HybridRAGRetriever:
         self._load_resources()
 
     def _load_resources(self) -> None:
-        if not self.chunks_path.exists() or not self.index_path.exists():
+        if not self.chunks_path.exists() or (not self.embeddings_path.exists() and not self.index_path.exists()):
             raise FileNotFoundError(
                 "RAG indeks dosyaları bulunamadı. Önce `python data_pipeline/build_rag_index.py` çalıştırın."
             )
@@ -115,7 +122,13 @@ class HybridRAGRetriever:
         with gzip.open(self.chunks_path, "rt", encoding="utf-8") as f:
             self.chunks = json.load(f)
 
-        self.index = faiss.read_index(str(self.index_path))
+        if self.embeddings_path.exists():
+            self.embeddings = np.load(str(self.embeddings_path)).astype(np.float32)
+        elif faiss is not None and self.index_path.exists():
+            self.index = faiss.read_index(str(self.index_path))
+        else:
+            raise RuntimeError("Vektör indeksi için `knowledge_embeddings.npy` veya `faiss` paketi gerekli.")
+
         self.embedder = SentenceTransformer(
             str(self.embed_model_dir),
             device=self.device_str,
@@ -214,20 +227,30 @@ class HybridRAGRetriever:
                 "related_questions": [],
             }
 
-        # 1. Yoğun FAISS araması ("query: " E5 formatı)
+        # 1. Yoğun vektör araması ("query: " E5 formatı; NumPy veya FAISS)
         q_emb = self.embedder.encode(
             [f"query: {query}"],
             normalize_embeddings=True,
             convert_to_numpy=True,
         ).astype(np.float32)
         k_dense = min(pool_k, len(self.chunks))
-        d_scores, d_indices = self.index.search(q_emb, k_dense)
         dense_rank: Dict[int, int] = {}
         dense_sim_map: Dict[int, float] = {}
-        for rank, (idx, score) in enumerate(zip(d_indices[0].tolist(), d_scores[0].tolist())):
-            if idx >= 0:
+        all_dense_sims: Optional[np.ndarray] = None
+
+        if self.embeddings is not None:
+            all_dense_sims = self.embeddings @ q_emb[0]
+            top_dense = np.argpartition(-all_dense_sims, kth=k_dense - 1)[:k_dense]
+            top_dense = top_dense[np.argsort(-all_dense_sims[top_dense])]
+            for rank, idx in enumerate(top_dense.tolist()):
                 dense_rank[idx] = rank + 1
-                dense_sim_map[idx] = float(score)
+                dense_sim_map[idx] = float(all_dense_sims[idx])
+        else:
+            d_scores, d_indices = self.index.search(q_emb, k_dense)
+            for rank, (idx, score) in enumerate(zip(d_indices[0].tolist(), d_scores[0].tolist())):
+                if idx >= 0:
+                    dense_rank[idx] = rank + 1
+                    dense_sim_map[idx] = float(score)
 
         # 2. Seyrek BM25 araması
         q_bm25_toks = _tokenize_bm25(query)
@@ -265,9 +288,11 @@ class HybridRAGRetriever:
             br = bm25_rank.get(idx)
             d_sim = dense_sim_map.get(idx)
             if d_sim is None:
-                # BM25'ten gelip dense top-40'ta olmayan adayın kosinüs benzerliğini al
-                vec = self.index.reconstruct(int(idx))
-                d_sim = float(np.dot(q_emb[0], vec))
+                if all_dense_sims is not None:
+                    d_sim = float(all_dense_sims[idx])
+                else:
+                    vec = self.index.reconstruct(int(idx))
+                    d_sim = float(np.dot(q_emb[0], vec))
 
             b_norm = (float(bm25_scores[idx]) / max(max_bm25, 1e-6)) if max_bm25 > 0 else 0.0
             lex_hit = self._lexical_hit_ratio(content_words, idx)

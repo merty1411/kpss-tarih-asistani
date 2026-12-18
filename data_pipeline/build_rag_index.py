@@ -25,13 +25,17 @@ if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
 import config
-import faiss
-faiss.omp_set_num_threads(1)
+try:
+    import faiss
+    faiss.omp_set_num_threads(1)
+except ImportError:
+    faiss = None
 from model.vocabulary import turkish_lower
 
 LOCAL_E5_DIR = config.MODEL_DIR / "local_e5_small"
 KNOWLEDGE_CHUNKS_PATH = config.DATA_DIR / "knowledge_chunks.json.gz"
 FAISS_INDEX_PATH = config.DATA_DIR / "knowledge_index.faiss"
+EMBEDDINGS_PATH = config.DATA_DIR / "knowledge_embeddings.npy"
 RAG_INDEX_REPORT_PATH = config.REPORTS_DIR / "rag_index_report.json"
 
 
@@ -290,9 +294,11 @@ def main() -> None:
     ).astype(np.float32)
 
     dim = embeddings.shape[1]
-    index = faiss.IndexFlatIP(dim)
-    index.add(embeddings)
-    faiss.write_index(index, str(FAISS_INDEX_PATH))
+    np.save(str(EMBEDDINGS_PATH), embeddings.astype(np.float16))
+    if faiss is not None:
+        index = faiss.IndexFlatIP(dim)
+        index.add(embeddings)
+        faiss.write_index(index, str(FAISS_INDEX_PATH))
 
     with gzip.open(KNOWLEDGE_CHUNKS_PATH, "wt", encoding="utf-8") as f:
         json.dump(chunks, f, ensure_ascii=False)

@@ -21,7 +21,13 @@ import config
 from backend.chatbot_service import ChatbotService
 from backend.quiz_service import QuizService
 from database.db_manager import DatabaseManager
-from model.rag_retriever import FAISS_INDEX_PATH, KNOWLEDGE_CHUNKS_PATH, LOCAL_E5_DIR, HybridRAGRetriever
+from model.rag_retriever import (
+    EMBEDDINGS_PATH,
+    FAISS_INDEX_PATH,
+    KNOWLEDGE_CHUNKS_PATH,
+    LOCAL_E5_DIR,
+    HybridRAGRetriever,
+)
 
 
 @st.cache_resource(show_spinner="Yerel derin öğrenme modelleri ve KPSS bilgi indeksi yükleniyor...")
@@ -36,7 +42,7 @@ def get_services() -> Tuple[DatabaseManager, QuizService, ChatbotService]:
         embedder = SentenceTransformer("intfloat/multilingual-e5-small", device="cpu")
         embedder.save(str(LOCAL_E5_DIR))
 
-    if not KNOWLEDGE_CHUNKS_PATH.exists() or not FAISS_INDEX_PATH.exists():
+    if not KNOWLEDGE_CHUNKS_PATH.exists() or (not EMBEDDINGS_PATH.exists() and not FAISS_INDEX_PATH.exists()):
         from data_pipeline.build_rag_index import main as build_rag_main
         build_rag_main()
 
