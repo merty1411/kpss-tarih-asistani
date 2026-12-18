@@ -35,7 +35,7 @@ with st.sidebar:
 st.markdown(
     """
     <div class="kpss-hero-banner">
-        <span class="kpss-hero-pill">YEREL DERİN ÖĞRENME &amp; HİBRİT RAG EĞİTİM PLATFORMU</span>
+        <span class="kpss-hero-pill">DERİN ÖĞRENME DÖNEM PROJESİ • PYTORCH + HİBRİT RAG</span>
         <h1>KPSS Tarih Asistanı</h1>
         <p>
             Türkçe doğal dil işleme, yerel BiGRU modelleri ve 80 soruluk KPSS Tarih sınav modülüyle

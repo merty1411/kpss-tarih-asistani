@@ -1,6 +1,6 @@
-# KPSS Tarih Asistanı — Yerel Doğal Dil İşleme ve Sınav Platformu
+# KPSS Tarih Asistanı — Yerel Derin Öğrenme Tabanlı Eğitim ve Sınav Platformu
 
-Üniversite Makine Öğrenmesi / Doğal Dil İşleme dönem projesi kapsamında geliştirilmiş; **harici yapay zekâ API'si kullanmadan** tamamen yerel ortamda (Apple Silicon M2 8 GB RAM / MPS / CPU) çalışan **KPSS Tarih Eğitim Asistanı ve Sınav Platformu**dur.
+Üniversite **Derin Öğrenme** dersi dönem projesi kapsamında geliştirilmiş; **harici yapay zekâ API'si kullanmadan** tamamen yerel ortamda (Apple Silicon M2 8 GB RAM / MPS / CPU) çalışan **KPSS Tarih Eğitim Asistanı ve Sınav Platformu**dur.
 
 > **Kesin Kısıt Uyumu:** Sistem OpenAI, Gemini, Claude veya Hugging Face Inference API'si kullanmaz. Tüm embedding, FAISS vektör araması, BM25, PyTorch BiGRU niyet sınıflandırma ve SQLite kalıcılık işlemleri yerel bilgisayarda çevrimdışı çalışır.
 

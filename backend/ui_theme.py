@@ -633,7 +633,7 @@ def render_brand_sidebar(stats: Optional[Dict] = None, db=None) -> None:
         """
         <div class="kpss-side-brand">
             <div class="kpss-side-brand-title">KPSS Tarih Asistanı</div>
-            <div class="kpss-side-brand-sub">Yerel Doğal Dil İşleme ve Sınav Platformu</div>
+            <div class="kpss-side-brand-sub">Derin Öğrenme Dersi • KPSS Platformu</div>
         </div>
         """,
         unsafe_allow_html=True,

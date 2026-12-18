@@ -41,7 +41,7 @@ st.markdown(
     """
     <div class="kpss-page-header">
         <h1>Akademik Değerlendirme ve Çalışma İstatistikleri</h1>
-        <p>Öğrenci test performansı, veri seti kapsamı ve yerel ML/DL mimarilerinin karşılaştırmalı ölçüm sonuçları.</p>
+        <p>Öğrenci test performansı, veri seti kapsamı ve yerel derin öğrenme mimarilerinin karşılaştırmalı ölçüm sonuçları.</p>
     </div>
     """,
     unsafe_allow_html=True,
