@@ -21,7 +21,7 @@ class DatabaseManager:
         self.init_db()
 
     def _connect(self) -> sqlite3.Connection:
-        conn = sqlite3.connect(self.db_path, check_same_thread=False)
+        conn = sqlite3.connect(self.db_path, check_same_thread=False, timeout=15.0)
         conn.row_factory = sqlite3.Row
         conn.execute("PRAGMA foreign_keys = ON")
         return conn
@@ -317,7 +317,7 @@ class DatabaseManager:
             now = self._now_iso()
             conn.execute(
                 """
-                INSERT INTO chat_sessions (
+                INSERT OR IGNORE INTO chat_sessions (
                     session_id, title, last_topic_id, last_subtopic_title,
                     active_question_id, last_question_id, discussion_context_json, created_at, updated_at
                 ) VALUES (?, ?, NULL, NULL, NULL, NULL, NULL, ?, ?)
@@ -329,7 +329,8 @@ class DatabaseManager:
                 (session_id,),
             ).fetchone()
             item = dict(row)
-            item["discussion_context"] = None
+            raw_dc = item.get("discussion_context_json")
+            item["discussion_context"] = json.loads(raw_dc) if raw_dc else None
             return item
 
     def list_chat_sessions(self) -> List[Dict]:
