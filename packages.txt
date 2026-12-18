@@ -1,0 +1,2 @@
+# Streamlit Community Cloud / Hugging Face Spaces sistem paketleri
+# SQLite ve standart Python araçları Python çalışma zamanı içinde dahili gelir.

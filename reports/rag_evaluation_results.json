@@ -1,0 +1,225 @@
+{
+  "test_pool_size": 400,
+  "knowledge_chunks_total": 11180,
+  "elapsed_seconds": 110.7,
+  "models": {
+    "TF-IDF + Cosine": {
+      "precision_at_1": 0.7725,
+      "precision_at_3": 0.36,
+      "precision_at_5": 0.243,
+      "recall_at_1": 0.7725,
+      "recall_at_3": 0.9075,
+      "recall_at_5": 0.945,
+      "mrr_at_5": 0.8408
+    },
+    "PyTorch BiGRU Cross-Matcher": {
+      "precision_at_1": 0.4725,
+      "precision_at_3": 0.2492,
+      "precision_at_5": 0.1875,
+      "recall_at_1": 0.4725,
+      "recall_at_3": 0.6725,
+      "recall_at_5": 0.7625,
+      "mrr_at_5": 0.5806
+    },
+    "Hibrit RAG (BM25 + E5-Small FAISS + RRF)": {
+      "precision_at_1": 0.8275,
+      "precision_at_3": 0.3842,
+      "precision_at_5": 0.256,
+      "recall_at_1": 0.8275,
+      "recall_at_3": 0.9375,
+      "recall_at_5": 0.96,
+      "mrr_at_5": 0.8818
+    }
+  },
+  "abstention_and_consistency": {
+    "in_domain_accuracy": 1.0,
+    "abstention_accuracy": 1.0,
+    "false_answer_rate": 0.0,
+    "in_domain_total": 10,
+    "in_domain_passed": 10,
+    "ood_total": 10,
+    "ood_abstained": 10,
+    "cases": [
+      {
+        "query": "Osmanlı neden yıkıldı?",
+        "expected_answerable": true,
+        "predicted_confident": true,
+        "confidence": 0.8156,
+        "query_type": "neden_sonuc",
+        "passed": true,
+        "top_source": "KPSS Müfredat Bilgi Havuzu"
+      },
+      {
+        "query": "Osmanlı Devleti'nin dağılma sebepleri nelerdir?",
+        "expected_answerable": true,
+        "predicted_confident": true,
+        "confidence": 0.8725,
+        "query_type": "neden_sonuc",
+        "passed": true,
+        "top_source": "KPSS Müfredat Bilgi Havuzu"
+      },
+      {
+        "query": "Osmanlı'nın çöküşüne yol açan faktörler neler?",
+        "expected_answerable": true,
+        "predicted_confident": true,
+        "confidence": 0.6684,
+        "query_type": "neden_sonuc",
+        "passed": true,
+        "top_source": "KPSS Müfredat Bilgi Havuzu"
+      },
+      {
+        "query": "Tanzimat ve Islahat Fermanı arasındaki farklar nelerdir?",
+        "expected_answerable": true,
+        "predicted_confident": true,
+        "confidence": 0.9062,
+        "query_type": "karsilastirma",
+        "passed": true,
+        "top_source": "KPSS Müfredat Bilgi Havuzu"
+      },
+      {
+        "query": "Sened-i İttifak ile Tanzimat arasındaki fark nedir?",
+        "expected_answerable": true,
+        "predicted_confident": true,
+        "confidence": 0.8003,
+        "query_type": "karsilastirma",
+        "passed": true,
+        "top_source": "KPSS Müfredat Bilgi Havuzu"
+      },
+      {
+        "query": "Kurtuluş Savaşı kronolojisi nedir?",
+        "expected_answerable": true,
+        "predicted_confident": true,
+        "confidence": 0.8468,
+        "query_type": "kronoloji",
+        "passed": true,
+        "top_source": "KPSS Müfredat Bilgi Havuzu"
+      },
+      {
+        "query": "Atatürk inkılapları kronolojisi nasıldır?",
+        "expected_answerable": true,
+        "predicted_confident": true,
+        "confidence": 0.8518,
+        "query_type": "kronoloji",
+        "passed": true,
+        "top_source": "KPSS Müfredat Bilgi Havuzu"
+      },
+      {
+        "query": "İlteriş Kağan kimdir?",
+        "expected_answerable": true,
+        "predicted_confident": true,
+        "confidence": 0.8383,
+        "query_type": "tanim_bilgi",
+        "passed": true,
+        "top_source": "KPSS Müfredat Bilgi Havuzu"
+      },
+      {
+        "query": "Kütahya-Eskişehir Savaşları kimlerle yapıldı?",
+        "expected_answerable": true,
+        "predicted_confident": true,
+        "confidence": 0.901,
+        "query_type": "tanim_bilgi",
+        "passed": true,
+        "top_source": "KPSS Müfredat Bilgi Havuzu"
+      },
+      {
+        "query": "Malazgirt Savaşı önemi nedir?",
+        "expected_answerable": true,
+        "predicted_confident": true,
+        "confidence": 0.7885,
+        "query_type": "tanim_bilgi",
+        "passed": true,
+        "top_source": "KPSS Müfredat Bilgi Havuzu"
+      },
+      {
+        "query": "Zorbulunmaz Kağan kimdir?",
+        "expected_answerable": false,
+        "predicted_confident": false,
+        "confidence": 0.38,
+        "query_type": "tanim_bilgi",
+        "passed": true,
+        "top_source": "KPSS Müfredat Bilgi Havuzu"
+      },
+      {
+        "query": "Kıvılcım Paşa Antlaşması ne zaman imzalandı?",
+        "expected_answerable": false,
+        "predicted_confident": false,
+        "confidence": 0.38,
+        "query_type": "kronoloji",
+        "passed": true,
+        "top_source": "TurHistQuAD"
+      },
+      {
+        "query": "Bugün İstanbul'da hava durumu nasıl olacak?",
+        "expected_answerable": false,
+        "predicted_confident": false,
+        "confidence": 0.15,
+        "query_type": "tanim_bilgi",
+        "passed": true,
+        "top_source": null
+      },
+      {
+        "query": "Kuantum mekaniği temel denklemleri nelerdir?",
+        "expected_answerable": false,
+        "predicted_confident": false,
+        "confidence": 0.38,
+        "query_type": "tanim_bilgi",
+        "passed": true,
+        "top_source": "Nutuk Q&A"
+      },
+      {
+        "query": "Sütlaç tatlısı nasıl pişirilir?",
+        "expected_answerable": false,
+        "predicted_confident": false,
+        "confidence": 0.38,
+        "query_type": "tanim_bilgi",
+        "passed": true,
+        "top_source": "TQuAD"
+      },
+      {
+        "query": "Brezilya futbol ligi son şampiyonu kim?",
+        "expected_answerable": false,
+        "predicted_confident": false,
+        "confidence": 0.15,
+        "query_type": "tanim_bilgi",
+        "passed": true,
+        "top_source": null
+      },
+      {
+        "query": "Napolyon Waterloo savaşında nasıl yenildi?",
+        "expected_answerable": false,
+        "predicted_confident": false,
+        "confidence": 0.15,
+        "query_type": "tanim_bilgi",
+        "passed": true,
+        "top_source": null
+      },
+      {
+        "query": "Antik Maya takvimi kaç günden oluşur?",
+        "expected_answerable": false,
+        "predicted_confident": false,
+        "confidence": 0.15,
+        "query_type": "tanim_bilgi",
+        "passed": true,
+        "top_source": null
+      },
+      {
+        "query": "Python ile web scraping nasıl yapılır?",
+        "expected_answerable": false,
+        "predicted_confident": false,
+        "confidence": 0.15,
+        "query_type": "tanim_bilgi",
+        "passed": true,
+        "top_source": null
+      },
+      {
+        "query": "Mars gezegeni Güneş etrafında kaç günde döner?",
+        "expected_answerable": false,
+        "predicted_confident": false,
+        "confidence": 0.15,
+        "query_type": "tanim_bilgi",
+        "passed": true,
+        "top_source": null
+      }
+    ]
+  }
+}

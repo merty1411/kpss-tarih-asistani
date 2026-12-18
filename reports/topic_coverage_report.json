@@ -1,0 +1,113 @@
+{
+  "kpss_14_topics": [
+    {
+      "topic": "İslamiyet Öncesi Türk Tarihi",
+      "external_dataset_count": 1,
+      "manual_kpss_count": 22,
+      "total_count": 23,
+      "external_coverage_status": "Kısmi / Az Sayıda Kayıt"
+    },
+    {
+      "topic": "İlk Türk-İslam Devletleri",
+      "external_dataset_count": 234,
+      "manual_kpss_count": 18,
+      "total_count": 252,
+      "external_coverage_status": "Yeterli (Dış Veri Seti)"
+    },
+    {
+      "topic": "Anadolu Selçuklu Devleti",
+      "external_dataset_count": 45,
+      "manual_kpss_count": 3,
+      "total_count": 48,
+      "external_coverage_status": "Kısmi / Az Sayıda Kayıt"
+    },
+    {
+      "topic": "Osmanlı Kuruluş Dönemi",
+      "external_dataset_count": 221,
+      "manual_kpss_count": 10,
+      "total_count": 231,
+      "external_coverage_status": "Yeterli (Dış Veri Seti)"
+    },
+    {
+      "topic": "Osmanlı Yükselme Dönemi",
+      "external_dataset_count": 1550,
+      "manual_kpss_count": 1,
+      "total_count": 1551,
+      "external_coverage_status": "Yeterli (Dış Veri Seti)"
+    },
+    {
+      "topic": "Osmanlı Kültür ve Medeniyeti",
+      "external_dataset_count": 1425,
+      "manual_kpss_count": 15,
+      "total_count": 1440,
+      "external_coverage_status": "Yeterli (Dış Veri Seti)"
+    },
+    {
+      "topic": "Osmanlı Duraklama ve Gerileme Dönemi",
+      "external_dataset_count": 1956,
+      "manual_kpss_count": 3,
+      "total_count": 1959,
+      "external_coverage_status": "Yeterli (Dış Veri Seti)"
+    },
+    {
+      "topic": "Islahatlar ve Tanzimat",
+      "external_dataset_count": 1596,
+      "manual_kpss_count": 5,
+      "total_count": 1601,
+      "external_coverage_status": "Yeterli (Dış Veri Seti)"
+    },
+    {
+      "topic": "Trablusgarp ve Balkan Savaşları",
+      "external_dataset_count": 179,
+      "manual_kpss_count": 2,
+      "total_count": 181,
+      "external_coverage_status": "Kısmi / Az Sayıda Kayıt"
+    },
+    {
+      "topic": "Birinci Dünya Savaşı",
+      "external_dataset_count": 395,
+      "manual_kpss_count": 2,
+      "total_count": 397,
+      "external_coverage_status": "Yeterli (Dış Veri Seti)"
+    },
+    {
+      "topic": "Kurtuluş Savaşı",
+      "external_dataset_count": 5575,
+      "manual_kpss_count": 22,
+      "total_count": 5597,
+      "external_coverage_status": "Yeterli (Dış Veri Seti)"
+    },
+    {
+      "topic": "Atatürk İlke ve İnkılapları",
+      "external_dataset_count": 32,
+      "manual_kpss_count": 19,
+      "total_count": 51,
+      "external_coverage_status": "Kısmi / Az Sayıda Kayıt"
+    },
+    {
+      "topic": "Cumhuriyet Dönemi",
+      "external_dataset_count": 1567,
+      "manual_kpss_count": 18,
+      "total_count": 1585,
+      "external_coverage_status": "Yeterli (Dış Veri Seti)"
+    },
+    {
+      "topic": "Çağdaş Türk ve Dünya Tarihi",
+      "external_dataset_count": 0,
+      "manual_kpss_count": 17,
+      "total_count": 17,
+      "external_coverage_status": "Dış Veri Setlerinde Yok (Manuel Müfredat ile Desteklendi)"
+    }
+  ],
+  "extra_external_categories": {
+    "Türk ve İslam Bilim Tarihi (TQuAD)": 7390
+  },
+  "topics_needing_manual_expansion": [
+    "İslamiyet Öncesi Türk Tarihi",
+    "Anadolu Selçuklu Devleti",
+    "Trablusgarp ve Balkan Savaşları",
+    "Atatürk İlke ve İnkılapları",
+    "Çağdaş Türk ve Dünya Tarihi"
+  ],
+  "manual_file_path": "data/manual_kpss_qa.json"
+}

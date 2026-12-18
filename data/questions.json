@@ -1,0 +1,1370 @@
+{
+  "metadata": {
+    "title": "KPSS Tarih Soru Bankası",
+    "version": "1.0",
+    "total_questions": 40,
+    "source_note": "MEB Tarih ve ÖSYM KPSS Tarih müfredat kazanımlarına uygun olarak hazırlanmış akademik proje soru havuzu."
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic_id": "islamiyet_oncesi",
+      "topic_name": "İslamiyet Öncesi Türk Tarihi",
+      "difficulty": "Orta",
+      "question": "Asya Hun Devleti hükümdarı Mete Han tarafından oluşturulan ve dünya askeri tarihine örnek olan ordu teşkilatı aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Onlu sistem",
+        "B": "Tımarlı sipahi sistemi",
+        "C": "Devşirme sistemi",
+        "D": "İkta sistemi",
+        "E": "Gulaman-ı Saray teşkilatı"
+      },
+      "correct_answer": "A",
+      "hint": "Ordunun on, yüz, bin ve on bin kişilik birimlere ayrılmasına dayanan sistemdir.",
+      "explanation": "Mete Han, ordunun komuta ve disiplinini güçlendirmek için askerleri onlu birimlere (onbaşı, yüzbaşı, binbaşı, tümenbaşı) ayırdığı onlu sistemi kurmuştur. Bu sistem sonraki Türk devletlerinde ve birçok dünya ordusunda esas alınmıştır."
+    },
+    {
+      "id": 2,
+      "topic_id": "islamiyet_oncesi",
+      "topic_name": "İslamiyet Öncesi Türk Tarihi",
+      "difficulty": "Kolay",
+      "question": "Tarihte 'Türk' adını devlet adı olarak kullanan ilk Türk devleti aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Asya Hun Devleti",
+        "B": "I. Göktürk Devleti",
+        "C": "Uygur Devleti",
+        "D": "Avar Kağanlığı",
+        "E": "Hazar Kağanlığı"
+      },
+      "correct_answer": "B",
+      "hint": "552 yılında Bumin Kağan önderliğinde Ötüken merkezli kurulmuştur.",
+      "explanation": "552 yılında Bumin Kağan tarafından kurulan I. Göktürk (Köktürk) Devleti, tarihte 'Türk' adını resmi devlet adı olarak kullanan ilk Türk devletidir."
+    },
+    {
+      "id": 3,
+      "topic_id": "islamiyet_oncesi",
+      "topic_name": "İslamiyet Öncesi Türk Tarihi",
+      "difficulty": "Orta",
+      "question": "Orhun Abideleri aşağıdaki Türk devletlerinden hangisi döneminde dikilmiştir?",
+      "options": {
+        "A": "Avrupa Hun Devleti",
+        "B": "Uygur Devleti",
+        "C": "II. Göktürk (Kutluk) Devleti",
+        "D": "Kırgızlar",
+        "E": "Türgişler"
+      },
+      "correct_answer": "C",
+      "hint": "Vezir Tonyukuk, Kültigin ve Bilge Kağan adına dikilen bu yazıtlar Kutluk Devleti dönemine aittir.",
+      "explanation": "Türk tarihinin ve edebiyatının ilk yazılı belgeleri olan Orhun Abideleri, VIII. yüzyılda II. Göktürk (Kutluk) Devleti döneminde Tonyukuk, Kültigin ve Bilge Kağan adına dikilmiştir."
+    },
+    {
+      "id": 4,
+      "topic_id": "islamiyet_oncesi",
+      "topic_name": "İslamiyet Öncesi Türk Tarihi",
+      "difficulty": "Kolay",
+      "question": "Manihaizm dinini benimseyerek konargöçer yaşamdan yerleşik şehir hayatına geçen ilk Türk devleti aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Uygurlar",
+        "B": "Kıpçaklar",
+        "C": "Peçenekler",
+        "D": "Karluklar",
+        "E": "Oğuzlar"
+      },
+      "correct_answer": "A",
+      "hint": "Bögü Kağan döneminde din değiştirerek mimari, tarım ve matbaacılıkta ilerlemişlerdir.",
+      "explanation": "Uygurlar, Bögü Kağan döneminde Manihaizm dinini kabul ettikten sonra yerleşik hayata geçmiş; tapınaklar, saraylar, sulama kanalları ve matbaa eserleri bırakmışlardır."
+    },
+    {
+      "id": 5,
+      "topic_id": "islamiyet_oncesi",
+      "topic_name": "İslamiyet Öncesi Türk Tarihi",
+      "difficulty": "Zor",
+      "question": "İslamiyet öncesi Türk devletlerinde hükümdarın yönetme yetkisinin Tanrı tarafından verildiğine inanılan anlayış ve bunun sonucu olarak ortaya çıkan temel siyasi sorun aşağıdakilerden hangisinde doğru verilmiştir?",
+      "options": {
+        "A": "Töre – Ekonomik bunalım",
+        "B": "Kut – Taht kavgaları",
+        "C": "Kurultay – Dış müdahale",
+        "D": "Balbal – Yerleşik yaşama geçiş",
+        "E": "Yabgu – Boyların dağılması"
+      },
+      "correct_answer": "B",
+      "hint": "Tanrısal yönetme yetkisinin hanedanın tüm erkek üyelerinde ortak sayılması hangi soruna yol açardı?",
+      "explanation": "Kut anlayışına göre yönetme yetkisi Tanrı tarafından kağana ve hanedanın tüm erkek üyelerine verilmiş kabul edilirdi. Belirli bir veraset sırası olmadığı için bu durum sık sık taht kavgalarına ve devletlerin bölünmesine neden olmuştur."
+    },
+    {
+      "id": 6,
+      "topic_id": "ilk_turk_islam",
+      "topic_name": "İlk Türk-İslam Devletleri",
+      "difficulty": "Kolay",
+      "question": "Türklerin kitleler halinde İslamiyet'i benimsemeye başlamasında dönüm noktası kabul edilen 751 tarihli savaş aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Dandanakan Savaşı",
+        "B": "Malazgirt Savaşı",
+        "C": "Talas Savaşı",
+        "D": "Pasinler Savaşı",
+        "E": "Katvan Savaşı"
+      },
+      "correct_answer": "C",
+      "hint": "Abbasiler ile Çinliler arasında gerçekleşmiş ve Karluk Türkleri Abbasilerin yanında yer almıştır.",
+      "explanation": "751 Talas Savaşı'nda Karlukların Abbasilere destek vermesiyle Çinliler yenilgiye uğratılmış, Orta Asya'nın Çin egemenliğine girmesi önlenmiş ve Türkler ile Müslüman Araplar arasındaki yakınlaşma hızlanmıştır."
+    },
+    {
+      "id": 7,
+      "topic_id": "ilk_turk_islam",
+      "topic_name": "İlk Türk-İslam Devletleri",
+      "difficulty": "Orta",
+      "question": "Orta Asya'da İslamiyet'i kabul eden ilk Türk devleti olan ve Türkçeyi resmi dil olarak koruyan devlet aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Karahanlılar",
+        "B": "Gazneliler",
+        "C": "Tolunoğulları",
+        "D": "Akşitler",
+        "E": "Harzemşahlar"
+      },
+      "correct_answer": "A",
+      "hint": "Satuk Buğra Han döneminde İslamiyet'i resmi din haline getirmişler; Kutadgu Bilig bu dönemde yazılmıştır.",
+      "explanation": "Karahanlılar, Orta Asya'da kurulan ilk Müslüman Türk devletidir. Halkı ve yöneticileri Türk olduğu için resmi dil olarak Türkçeyi sürdürmüşlerdir."
+    },
+    {
+      "id": 8,
+      "topic_id": "ilk_turk_islam",
+      "topic_name": "İlk Türk-İslam Devletleri",
+      "difficulty": "Orta",
+      "question": "1040 yılında Büyük Selçuklu Devleti ile Gazneliler arasında yapılan ve Büyük Selçukluların resmen kuruluşunu sağlayan savaş hangisidir?",
+      "options": {
+        "A": "Nesa Savaşı",
+        "B": "Serahs Savaşı",
+        "C": "Dandanakan Savaşı",
+        "D": "Malazgirt Savaşı",
+        "E": "Kösedağ Savaşı"
+      },
+      "correct_answer": "C",
+      "hint": "Tuğrul ve Çağrı Beylerin Gazneli Mesut'u yendiği 1040 tarihli savaştır.",
+      "explanation": "1040 Dandanakan Savaşı sonucunda Büyük Selçuklu Devleti resmen kurulmuş, Gazneliler ise yıkılış sürecine girmiştir."
+    },
+    {
+      "id": 9,
+      "topic_id": "ilk_turk_islam",
+      "topic_name": "İlk Türk-İslam Devletleri",
+      "difficulty": "Kolay",
+      "question": "1071 Malazgirt Zaferi ile Anadolu'nun kapılarını Türklere açan Büyük Selçuklu hükümdarı kimdir?",
+      "options": {
+        "A": "Tuğrul Bey",
+        "B": "Sultan Alparslan",
+        "C": "Melikşah",
+        "D": "Sultan Sencer",
+        "E": "I. Kılıç Arslan"
+      },
+      "correct_answer": "B",
+      "hint": "Bizans İmparatoru Romen Diyojen'i esir alan Büyük Selçuklu sultanıdır.",
+      "explanation": "Sultan Alparslan, 26 Ağustos 1071'de Malazgirt Ovası'nda Bizans ordusunu yenerek Anadolu'nun Türkleşme sürecini başlatmıştır."
+    },
+    {
+      "id": 10,
+      "topic_id": "ilk_turk_islam",
+      "topic_name": "İlk Türk-İslam Devletleri",
+      "difficulty": "Zor",
+      "question": "Büyük Selçuklu Devleti'nde vezir Nizamülmülk tarafından hem devlet adamı yetiştirmek hem de yıkıcı fikir akımlarına karşı ilmi mücadele yürütmek amacıyla kurulan eğitim kurumları aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Enderun Mektepleri",
+        "B": "Nizamiye Medreseleri",
+        "C": "Darülfünun",
+        "D": "Rüştiyeler",
+        "E": "Mülkiye Mektebi"
+      },
+      "correct_answer": "B",
+      "hint": "Adını kurucusu olan ünlü Selçuklu vezirinden almıştır.",
+      "explanation": "Vezir Nizamülmülk öncülüğünde başta Bağdat olmak üzere kurulan Nizamiye Medreseleri, yükseköğretim alanında devletin memur ve kadı ihtiyacını karşılamış ve Batınilik akımına karşı fikrî mücadele yürütmüştür."
+    },
+    {
+      "id": 11,
+      "topic_id": "osmanli_tarihi",
+      "topic_name": "Osmanlı Tarihi",
+      "difficulty": "Kolay",
+      "question": "Osmanlı Beyliği'nin kuruluş döneminde önemli merkezlerinden biri aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Söğüt",
+        "B": "İstanbul",
+        "C": "Edirne",
+        "D": "Konya",
+        "E": "Ankara"
+      },
+      "correct_answer": "A",
+      "hint": "Bilecik çevresinde bulunan, Osman Bey'in beyliği kurduğu ilk merkezdir.",
+      "explanation": "Osmanlı Beyliği, 13. yüzyılın sonlarında Anadolu'nun kuzeybatısındaki Söğüt ve Domaniç çevresinde kurulmuştur. Edirne I. Murat, İstanbul ise II. Mehmet (Fatih) döneminde başkent yapılmıştır."
+    },
+    {
+      "id": 12,
+      "topic_id": "osmanli_tarihi",
+      "topic_name": "Osmanlı Tarihi",
+      "difficulty": "Orta",
+      "question": "Osmanlı Devleti ile Bizans İmparatorluğu arasında yapılan ilk savaş aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sırpsındığı Savaşı",
+        "B": "Koyunhisar (Bafeus) Savaşı",
+        "C": "Palekanon Savaşı",
+        "D": "I. Kosova Savaşı",
+        "E": "Niğbolu Savaşı"
+      },
+      "correct_answer": "B",
+      "hint": "1302 yılında Osman Bey döneminde gerçekleşmiştir.",
+      "explanation": "1302 yılında Osman Bey komutasındaki kuvvetlerle Bizans arasında yapılan Koyunhisar (Bafeus) Savaşı, Osmanlı-Bizans tarihindeki ilk askerî karşılaşmadır."
+    },
+    {
+      "id": 13,
+      "topic_id": "osmanli_tarihi",
+      "topic_name": "Osmanlı Tarihi",
+      "difficulty": "Orta",
+      "question": "1402 Ankara Savaşı'nın ardından yaşanan 11 yıllık Fetret Devri'ne son vererek devleti yeniden toparladığı için 'ikinci kurucu' olarak anılan Osmanlı padişahı kimdir?",
+      "options": {
+        "A": "Yıldırım Bayezid",
+        "B": "I. Mehmet (Çelebi Mehmet)",
+        "C": "II. Murat",
+        "D": "Orhan Bey",
+        "E": "I. Murat"
+      },
+      "correct_answer": "B",
+      "hint": "Kardeşleri Musa, İsa ve Süleyman Çelebiler arasındaki taht mücadelesini 1413'te kazanmıştır.",
+      "explanation": "I. Mehmet (Çelebi Mehmet), 1402-1413 yılları arasındaki Fetret Devri'ni sona erdirip Anadolu ve Rumeli'de merkezi otoriteyi yeniden sağladığı için Osmanlı'nın ikinci kurucusu sayılır."
+    },
+    {
+      "id": 14,
+      "topic_id": "osmanli_tarihi",
+      "topic_name": "Osmanlı Tarihi",
+      "difficulty": "Orta",
+      "question": "Osmanlı Devleti'nin ilk kez büyük çapta toprak kaybettiği ve Gerileme Dönemi'nin başlangıcı sayılan 1699 tarihli antlaşma hangisidir?",
+      "options": {
+        "A": "Zitvatorok Antlaşması",
+        "B": "Vasvar Antlaşması",
+        "C": "Karlofça Antlaşması",
+        "D": "Pasarofça Antlaşması",
+        "E": "Küçük Kaynarca Antlaşması"
+      },
+      "correct_answer": "C",
+      "hint": "II. Viyana Kuşatması sonrası Kutsal İttifak devletleriyle imzalanmıştır.",
+      "explanation": "1699 Karlofça Antlaşması ile Osmanlı Devleti batıda ilk kez geniş topraklar kaybetmiş ve savunma durumuna geçerek Gerileme Dönemi'ne girmiştir."
+    },
+    {
+      "id": 15,
+      "topic_id": "osmanli_tarihi",
+      "topic_name": "Osmanlı Tarihi",
+      "difficulty": "Zor",
+      "question": "1839 yılında Gülhane Parkı'nda okunan ve can, mal, namus güvenliği ile kanun önünde eşitlik ilkelerini benimseyen ferman aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sened-i İttifak",
+        "B": "Tanzimat Fermanı",
+        "C": "Islahat Fermanı",
+        "D": "Kanun-i Esasi",
+        "E": "Muharrem Kararnamesi"
+      },
+      "correct_answer": "B",
+      "hint": "Abdülmecid döneminde Mustafa Reşit Paşa tarafından okunan Gülhane Hatt-ı Hümayunu'dur.",
+      "explanation": "3 Kasım 1839'da ilan edilen Tanzimat Fermanı ile padişah kendi iradesinin üzerinde kanun gücünün varlığını tanımış, tüm tebaaya can, mal ve namus güvenliği vadetmiştir."
+    },
+    {
+      "id": 16,
+      "topic_id": "osmanli_kultur_medeniyet",
+      "topic_name": "Osmanlı Kültür ve Medeniyeti",
+      "difficulty": "Orta",
+      "question": "Osmanlı Devleti'nde Divan-ı Hümayun üyelerinden hangisi padişahın ferman ve beratlarına tuğra çekmekle ve dirlik topraklarının kayıtlarını tutmakla görevliydi?",
+      "options": {
+        "A": "Defterdar",
+        "B": "Kazasker",
+        "C": "Nişancı",
+        "D": "Şeyhülislam",
+        "E": "Kaptan-ı Derya"
+      },
+      "correct_answer": "C",
+      "hint": "Kalemiye sınıfına mensuptur ve örfi hukuk ile yazışmalardan sorumludur.",
+      "explanation": "Nişancı, Divan-ı Hümayun'da yazışmaları düzenler, padişahın fermanlarına tuğra çeker, fethedilen toprakları tahrir defterlerine kaydeder ve dirlik dağıtımını yürütürdü."
+    },
+    {
+      "id": 17,
+      "topic_id": "osmanli_kultur_medeniyet",
+      "topic_name": "Osmanlı Kültür ve Medeniyeti",
+      "difficulty": "Kolay",
+      "question": "Osmanlı Devleti'nde tarımsal üretimin sürekliliğini sağlamak ve hazineden nakit para çıkmadan taşra ordusu yetiştirmek amacıyla uygulanan toprak sistemi hangisidir?",
+      "options": {
+        "A": "İltizam sistemi",
+        "B": "Malikane sistemi",
+        "C": "Tımar sistemi",
+        "D": "Lonca sistemi",
+        "E": "Müsadere sistemi"
+      },
+      "correct_answer": "C",
+      "hint": "Devlete ait miri toprakların vergi gelirlerinin hizmet karşılığı görevlilere bırakılmasına dayanır.",
+      "explanation": "Tımar sistemi sayesinde toprak boş kalmaz, vergiler yerinde toplanır, taşrada güvenlik sağlanır ve devlet hazinesinden ek maaş ödenmeden Tımarlı Sipahi ordusu beslenirdi."
+    },
+    {
+      "id": 18,
+      "topic_id": "osmanli_kultur_medeniyet",
+      "topic_name": "Osmanlı Kültür ve Medeniyeti",
+      "difficulty": "Orta",
+      "question": "Osmanlı devlet yönetimindeki 'İlmiye' sınıfı içerisinde aşağıdakilerden hangisi yer alır?",
+      "options": {
+        "A": "Sadrazam",
+        "B": "Defterdar",
+        "C": "Nişancı",
+        "D": "Kazasker",
+        "E": "Yeniçeri Ağası"
+      },
+      "correct_answer": "D",
+      "hint": "Kadı ve müderrislerin atamasını yapan yüksek yargı ve eğitim görevlisidir.",
+      "explanation": "İlmiye sınıfı din, eğitim ve hukuk işlerinden sorumluydu; şeyhülislam, kazasker, kadı ve müderrisler bu sınıfta yer alırdı. Sadrazam ve Yeniçeri Ağası Seyfiye, defterdar ve nişancı Kalemiye sınıfındandır."
+    },
+    {
+      "id": 19,
+      "topic_id": "osmanli_kultur_medeniyet",
+      "topic_name": "Osmanlı Kültür ve Medeniyeti",
+      "difficulty": "Orta",
+      "question": "Topkapı Sarayı içinde yer alan ve devşirme kökenli yetenekli gençlerin üst düzey devlet adamı olarak yetiştirildiği saray okulu aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Sahn-ı Seman Medresesi",
+        "B": "Enderun Mektebi",
+        "C": "Süleymaniye Medresesi",
+        "D": "Darüşşifa",
+        "E": "Mekteb-i Harbiye"
+      },
+      "correct_answer": "B",
+      "hint": "Sarayın iç bölümünde yer alan ve Osmanlı bürokrasisine nitelikli yöneticiler yetiştiren kurumdur.",
+      "explanation": "Enderun Mektebi, II. Murat döneminde temelleri atılan ve Fatih döneminde Topkapı Sarayı'nda kurumsallaşan, devşirme gençleri devlet adamı ve komutan olarak yetiştiren saray okuludur."
+    },
+    {
+      "id": 20,
+      "topic_id": "osmanli_kultur_medeniyet",
+      "topic_name": "Osmanlı Kültür ve Medeniyeti",
+      "difficulty": "Zor",
+      "question": "Osmanlı ekonomisinde esnafın üretim kalitesini denetleyen, haksız rekabeti önleyen ve ürünlere tavan fiyat (narh) belirlenmesinde rol oynayan teşkilat aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Gedik / Lonca teşkilatı",
+        "B": "Vakıf sistemi",
+        "C": "Miri arazi sistemi",
+        "D": "Kapıkulu Ocağı",
+        "E": "Düyun-ı Umumiye"
+      },
+      "correct_answer": "A",
+      "hint": "Ahi teşkilatının Osmanlı şehir ekonomisindeki devamı olan mesleki örgütlenmedir.",
+      "explanation": "Lonca teşkilatı, Osmanlı şehirlerinde esnaf ve zanaatkarları bir araya getirerek çırak-kalfa-usta eğitimi verir, kalite kontrolü yapar, narh (fiyat) denetimini sağlar ve üyeler arası dayanışmayı yürütürdü."
+    },
+    {
+      "id": 21,
+      "topic_id": "kurtulus_savasi",
+      "topic_name": "Kurtuluş Savaşı",
+      "difficulty": "Kolay",
+      "question": "'Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır.' maddesiyle Milli Mücadele'nin amacı, gerekçesi ve yöntemini ortaya koyan belge hangisidir?",
+      "options": {
+        "A": "Havza Genelgesi",
+        "B": "Amasya Genelgesi",
+        "C": "Erzurum Kongresi",
+        "D": "Misak-ı Milli",
+        "E": "Tekalif-i Milliye Emirleri"
+      },
+      "correct_answer": "B",
+      "hint": "22 Haziran 1919'da Mustafa Kemal, Rauf Orbay, Refet Bele ve Ali Fuat Cebesoy'un imzasıyla yayınlanmıştır.",
+      "explanation": "22 Haziran 1919 Amasya Genelgesi, Milli Mücadele'nin programını ve ihtilal niteliğini ortaya koyan temel belgedir; ilk kez ulusal egemenliğe işaret etmiştir."
+    },
+    {
+      "id": 22,
+      "topic_id": "kurtulus_savasi",
+      "topic_name": "Kurtuluş Savaşı",
+      "difficulty": "Orta",
+      "question": "Doğu Cephesi'nde Kazım Karabekir komutasındaki Türk kuvvetlerinin başarısı sonucunda imzalanan ve TBMM'nin uluslararası alandaki ilk siyasi zaferi sayılan antlaşma hangisidir?",
+      "options": {
+        "A": "Moskova Antlaşması",
+        "B": "Gümrü Antlaşması",
+        "C": "Kars Antlaşması",
+        "D": "Ankara Antlaşması",
+        "E": "Mudanya Ateşkes Antlaşması"
+      },
+      "correct_answer": "B",
+      "hint": "3 Aralık 1920'de Ermenistan ile imzalanmıştır.",
+      "explanation": "3 Aralık 1920'de Ermenistan ile imzalanan Gümrü Antlaşması, TBMM'yi tanıyan ilk uluslararası antlaşmadır ve Doğu Cephesi'ndeki çatışmaları sona erdirmiştir."
+    },
+    {
+      "id": 23,
+      "topic_id": "kurtulus_savasi",
+      "topic_name": "Kurtuluş Savaşı",
+      "difficulty": "Orta",
+      "question": "Hangi kongrede 'Manda ve himaye kabul edilemez' kararı ilk kez alınmış ve Doğu illerini temsil etmek üzere Temsil Heyeti oluşturulmuştur?",
+      "options": {
+        "A": "Balıkesir Kongresi",
+        "B": "Alaşehir Kongresi",
+        "C": "Erzurum Kongresi",
+        "D": "Sivas Kongresi",
+        "E": "Pozantı Kongresi"
+      },
+      "correct_answer": "C",
+      "hint": "23 Temmuz - 7 Ağustos 1919 tarihleri arasında toplanmıştır; toplanışı bölgesel, kararları ulusaldır.",
+      "explanation": "Erzurum Kongresi'nde ilk kez milli sınırlardan söz edilmiş, manda ve himaye reddedilmiş ve 9 kişilik Temsil Heyeti kurulmuştur."
+    },
+    {
+      "id": 24,
+      "topic_id": "kurtulus_savasi",
+      "topic_name": "Kurtuluş Savaşı",
+      "difficulty": "Kolay",
+      "question": "1921 yılında kazanılması sonrasında Mustafa Kemal Paşa'ya TBMM tarafından 'Gazi' unvanı ve 'Mareşal' rütbesi verilen savaş hangisidir?",
+      "options": {
+        "A": "I. İnönü Savaşı",
+        "B": "II. İnönü Savaşı",
+        "C": "Sakarya Meydan Muharebesi",
+        "D": "Başkomutanlık Meydan Muharebesi",
+        "E": "Kütahya-Eskişehir Savaşları"
+      },
+      "correct_answer": "C",
+      "hint": "22 gün 22 gece süren ve 1683 II. Viyana'dan beri süren geri çekilişi durduran savaştır.",
+      "explanation": "23 Ağustos - 13 Eylül 1921 tarihlerinde kazanılan Sakarya Meydan Muharebesi sonrasında TBMM, 19 Eylül 1921'de Mustafa Kemal Paşa'ya Gazi unvanı ve Mareşallik rütbesi vermiştir."
+    },
+    {
+      "id": 25,
+      "topic_id": "kurtulus_savasi",
+      "topic_name": "Kurtuluş Savaşı",
+      "difficulty": "Zor",
+      "question": "24 Temmuz 1923 tarihinde imzalanan Lozan Barış Antlaşması ile aşağıdaki konulardan hangisi Türkiye'nin tam bağımsızlığı doğrultusunda kesin olarak çözüme kavuşturulmuştur?",
+      "options": {
+        "A": "Musul sorunu",
+        "B": "Hatay meselesi",
+        "C": "Kapitülasyonların kaldırılması",
+        "D": "Boğazlarda tam egemenlik sağlanması",
+        "E": "Nüfus mübadelesinin tamamen tamamlanması"
+      },
+      "correct_answer": "C",
+      "hint": "Ekonomik ve adli bağımsızlığı kısıtlayan ayrıcalıklar Lozan'da tamamen sona erdirilmiştir.",
+      "explanation": "Lozan Barış Antlaşması ile yüzyıllardır Osmanlı ekonomisini ve yargısını kısıtlayan kapitülasyonlar kesin olarak kaldırılmıştır. Musul 1926 Ankara Antlaşması'yla, Boğazlar tam egemenliği 1936 Montrö ile, Hatay ise 1939'da çözülmüştür."
+    },
+    {
+      "id": 26,
+      "topic_id": "ataturk_ilke_inkilap",
+      "topic_name": "Atatürk İlke ve İnkılapları",
+      "difficulty": "Kolay",
+      "question": "1 Kasım 1922 tarihinde Saltanatın kaldırılması, Atatürk ilkelerinden öncelikle hangisinin doğrudan bir gereğidir?",
+      "options": {
+        "A": "Devletçilik",
+        "B": "Cumhuriyetçilik",
+        "C": "Milliyetçilik",
+        "D": "Halkçılık",
+        "E": "Özel teşebbüsçülük"
+      },
+      "correct_answer": "B",
+      "hint": "Yönetimin tek kişiden (hanedandan) alınıp ulusal egemenliğe dayandırılmasını ifade eden ilkedir.",
+      "explanation": "Saltanatın kaldırılmasıyla egemenlik hanedandan alınıp millete verilmiş, böylece ulusal egemenliğe dayalı Cumhuriyetçilik ilkesinin önündeki en büyük engel ortadan kaldırılmıştır."
+    },
+    {
+      "id": 27,
+      "topic_id": "ataturk_ilke_inkilap",
+      "topic_name": "Atatürk İlke ve İnkılapları",
+      "difficulty": "Orta",
+      "question": "3 Mart 1924 tarihinde çıkarılan ve ülkedeki tüm eğitim-öğretim kurumlarını Milli Eğitim Bakanlığı çatısı altında birleştiren kanun aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Takrir-i Sükun Kanunu",
+        "B": "Tevhid-i Tedrisat Kanunu",
+        "C": "Teşvik-i Sanayi Kanunu",
+        "D": "Kabotaj Kanunu",
+        "E": "Soyadı Kanunu"
+      },
+      "correct_answer": "B",
+      "hint": "Kelime anlamı 'öğretimin birleştirilmesi' demektir.",
+      "explanation": "3 Mart 1924'te kabul edilen Tevhid-i Tedrisat (Öğretimin Birleştirilmesi) Kanunu ile medreseler ve yabancı okullar dahil tüm eğitim kurumları Maarif Vekaletine bağlanarak eğitimde ikilik sonlandırılmıştır."
+    },
+    {
+      "id": 28,
+      "topic_id": "ataturk_ilke_inkilap",
+      "topic_name": "Atatürk İlke ve İnkılapları",
+      "difficulty": "Orta",
+      "question": "1926 yılında kabul edilen Türk Medeni Kanunu ile aşağıdakilerden hangisi sağlanmamıştır?",
+      "options": {
+        "A": "Resmi nikahın zorunlu hale getirilmesi",
+        "B": "Miras ve şahitlikte kadın-erkek eşitliği",
+        "C": "Kadınlara milletvekili seçme ve seçilme hakkı verilmesi",
+        "D": "Tek eşle evlilik ilkesinin benimsenmesi",
+        "E": "Kadınlara istediği mesleğe girme hakkının tanınması"
+      },
+      "correct_answer": "C",
+      "hint": "Medeni Kanun sosyal ve hukuki hakları düzenler; siyasi haklar 1930-1934 arasında verilmiştir.",
+      "explanation": "1926 Türk Medeni Kanunu aile, miras ve medeni haklarda kadın-erkek eşitliğini getirmiş ancak siyasi haklar içermemiştir. Kadınlara milletvekili seçme ve seçilme hakkı 5 Aralık 1934'te tanınmıştır."
+    },
+    {
+      "id": 29,
+      "topic_id": "ataturk_ilke_inkilap",
+      "topic_name": "Atatürk İlke ve İnkılapları",
+      "difficulty": "Orta",
+      "question": "Özel sektörün sermaye ve teknik yetersizliği nedeniyle büyük sanayi yatırımlarının devlet eliyle gerçekleştirilmesini öngören Atatürk ilkesi hangisidir?",
+      "options": {
+        "A": "Laiklik",
+        "B": "Devletçilik",
+        "C": "Cumhuriyetçilik",
+        "D": "İnkılapçılık",
+        "E": "Milliyetçilik"
+      },
+      "correct_answer": "B",
+      "hint": "1930'lu yıllarda Birinci Beş Yıllık Sanayi Planı ve Sümerbank gibi kurumlarla uygulanmıştır.",
+      "explanation": "Devletçilik ilkesi, 1929 Dünya Ekonomik Bunalımı sonrası özel teşebbüsün yapamadığı temel sanayi ve altyapı yatırımlarını devletin üstlenmesi esasına dayanır."
+    },
+    {
+      "id": 30,
+      "topic_id": "ataturk_ilke_inkilap",
+      "topic_name": "Atatürk İlke ve İnkılapları",
+      "difficulty": "Zor",
+      "question": "1 Temmuz 1926'da yürürlüğe giren ve Türk kara sularında yolcu ile yük taşıma hakkını yalnızca Türk vatandaşlarına ve gemilerine tanıyan kanun hangisidir?",
+      "options": {
+        "A": "Kabotaj Kanunu",
+        "B": "Aşar Vergisinin Kaldırılması",
+        "C": "İzmir İktisat Kongresi Kararları",
+        "D": "Maarif Teşkilatı Kanunu",
+        "E": "Hıyanet-i Vataniye Kanunu"
+      },
+      "correct_answer": "A",
+      "hint": "Denizcilik ve Deniz Ticareti alanında Milliyetçilik ilkesinin bir uygulamasıdır.",
+      "explanation": "1 Temmuz 1926'da yürürlüğe giren Kabotaj Kanunu ile Türk denizlerinde ve limanlarında işletmecilik yabancılardan alınarak Türk vatandaşlarına verilmiştir."
+    },
+    {
+      "id": 31,
+      "topic_id": "cumhuriyet_donemi",
+      "topic_name": "Cumhuriyet Dönemi",
+      "difficulty": "Kolay",
+      "question": "Türkiye Cumhuriyeti tarihinin 1924 yılında kurulan ilk muhalefet partisi aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Serbest Cumhuriyet Fırkası",
+        "B": "Terakkiperver Cumhuriyet Fırkası",
+        "C": "Demokrat Parti",
+        "D": "Milli Kalkınma Partisi",
+        "E": "Hürriyet ve İtilaf Fırkası"
+      },
+      "correct_answer": "B",
+      "hint": "Kazım Karabekir, Rauf Orbay, Ali Fuat Cebesoy ve Refet Bele öncülüğünde kurulmuştur.",
+      "explanation": "17 Kasım 1924'te kurulan Terakkiperver Cumhuriyet Fırkası, Türkiye Cumhuriyeti'nin ilk muhalefet partisidir. 1925'te Şeyh Sait İsyanı sonrası Takrir-i Sükun döneminde kapatılmıştır."
+    },
+    {
+      "id": 32,
+      "topic_id": "cumhuriyet_donemi",
+      "topic_name": "Cumhuriyet Dönemi",
+      "difficulty": "Orta",
+      "question": "1936 yılında imzalanan ve Boğazlar Komisyonu'nu kaldırarak İstanbul ve Çanakkale Boğazları üzerindeki tam egemenliği Türkiye'ye devreden uluslararası sözleşme hangisidir?",
+      "options": {
+        "A": "Lozan Boğazlar Sözleşmesi",
+        "B": "Montrö Boğazlar Sözleşmesi",
+        "C": "Balkan Antantı",
+        "D": "Sadabat Paktı",
+        "E": "Briand-Kellogg Paktı"
+      },
+      "correct_answer": "B",
+      "hint": "İsviçre'nin Montreux kentinde imzalanmıştır.",
+      "explanation": "20 Temmuz 1936'da imzalanan Montrö Boğazlar Sözleşmesi ile Lozan'da kurulan uluslararası Boğazlar Komisyonu kaldırılmış ve Türkiye Boğazları askerleştirme hakkını elde etmiştir."
+    },
+    {
+      "id": 33,
+      "topic_id": "cumhuriyet_donemi",
+      "topic_name": "Cumhuriyet Dönemi",
+      "difficulty": "Orta",
+      "question": "Atatürk dönemi dış politikasında doğu sınırlarının güvenliğini sağlamak amacıyla 1937 yılında Türkiye, İran, Irak ve Afganistan arasında imzalanan pakt aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Balkan Antantı",
+        "B": "Akdeniz Paktı",
+        "C": "Sadabat Paktı",
+        "D": "Bağdat Paktı",
+        "E": "Locarno Antlaşması"
+      },
+      "correct_answer": "C",
+      "hint": "İtalya'nın Habeşistan'ı işgalinin doğurduğu tehdit üzerine Tahran'da imzalanmıştır.",
+      "explanation": "8 Temmuz 1937'de Tahran'daki Sadabat Sarayı'nda Türkiye, İran, Irak ve Afganistan arasında imzalanan Sadabat Paktı, doğu sınırlarının güvenliğini ve bölgesel barışı hedeflemiştir."
+    },
+    {
+      "id": 34,
+      "topic_id": "cumhuriyet_donemi",
+      "topic_name": "Cumhuriyet Dönemi",
+      "difficulty": "Kolay",
+      "question": "Atatürk'ün 'Kırk asırlık Türk yurdu düşman elinde esir kalamaz' diyerek üzerinde hassasiyetle durduğu ve 1939 yılında anavatana katılan ilimiz hangisidir?",
+      "options": {
+        "A": "Kars",
+        "B": "Musul",
+        "C": "Hatay",
+        "D": "Edirne",
+        "E": "Batum"
+      },
+      "correct_answer": "C",
+      "hint": "1938'de bağımsız devlet olarak kurulmuş, 29 Haziran 1939'da meclis kararıyla Türkiye'ye katılmıştır.",
+      "explanation": "Atatürk'ün 'şahsi meselem' olarak nitelediği Hatay sorunu diplomasi yoluyla çözülmüş, Hatay Millet Meclisi 29 Haziran 1939'da Türkiye Cumhuriyeti'ne katılma kararı almıştır."
+    },
+    {
+      "id": 35,
+      "topic_id": "cumhuriyet_donemi",
+      "topic_name": "Cumhuriyet Dönemi",
+      "difficulty": "Zor",
+      "question": "Türkiye'de kesintisiz çok partili siyasi hayata geçiş sürecinde 1946 yılında Celal Bayar, Adnan Menderes, Fuat Köprülü ve Refik Koraltan tarafından kurulan parti hangisidir?",
+      "options": {
+        "A": "Serbest Cumhuriyet Fırkası",
+        "B": "Demokrat Parti",
+        "C": "Millet Partisi",
+        "D": "Adalet Partisi",
+        "E": "Cumhuriyetçi Köylü Millet Partisi"
+      },
+      "correct_answer": "B",
+      "hint": "Dörtlü Takrir sonrasında 7 Ocak 1946'da kurulmuş ve 1950 seçimlerini kazanmıştır.",
+      "explanation": "CHP içindeki Dörtlü Takrir hareketinin ardından 7 Ocak 1946'da kurulan Demokrat Parti, 1950 genel seçimlerini kazanarak 27 yıllık tek parti dönemini sonlandırmıştır."
+    },
+    {
+      "id": 36,
+      "topic_id": "cagdas_turk_dunya",
+      "topic_name": "Çağdaş Türk ve Dünya Tarihi",
+      "difficulty": "Orta",
+      "question": "Türkiye, II. Dünya Savaşı sonrasında Sovyet tehdidine karşı Batı bloğunda güvenlik arayışları ve Kore Savaşı'na asker göndermesinin ardından hangi yıl NATO'ya üye olmuştur?",
+      "options": {
+        "A": "1945",
+        "B": "1949",
+        "C": "1952",
+        "D": "1955",
+        "E": "1960"
+      },
+      "correct_answer": "C",
+      "hint": "Yunanistan ile birlikte aynı yıl Kuzey Atlantik Antlaşması Örgütü'ne kabul edilmiştir.",
+      "explanation": "Türkiye, 1950'de Kore Savaşı'na tugay göndererek Batı ittifakına katkısını göstermiş ve 18 Şubat 1952 tarihinde Yunanistan ile birlikte NATO'ya üye olmuştur."
+    },
+    {
+      "id": 37,
+      "topic_id": "cagdas_turk_dunya",
+      "topic_name": "Çağdaş Türk ve Dünya Tarihi",
+      "difficulty": "Orta",
+      "question": "II. Dünya Savaşı sonrası ABD'nin, Sovyet yayılmasına karşı Türkiye ve Yunanistan'a askerî ve ekonomik yardım sağlamasını öngören ilk dış politika girişimi hangisidir?",
+      "options": {
+        "A": "Truman Doktrini",
+        "B": "Balfour Deklarasyonu",
+        "C": "Monroe Doktrini",
+        "D": "Molotov Planı",
+        "E": "Wilson İlkeleri"
+      },
+      "correct_answer": "A",
+      "hint": "1947 yılında ABD Başkanı Harry Truman tarafından ilan edilmiştir.",
+      "explanation": "12 Mart 1947'de açıklanan Truman Doktrini ile ABD, komünizm tehdidi altındaki Türkiye ve Yunanistan'a doğrudan askerî ve ekonomik yardım sağlama kararı almıştır."
+    },
+    {
+      "id": 38,
+      "topic_id": "cagdas_turk_dunya",
+      "topic_name": "Çağdaş Türk ve Dünya Tarihi",
+      "difficulty": "Kolay",
+      "question": "1974 yılında Kıbrıs'taki Yunan darbesi ve Türklere yönelik saldırılar üzerine garantörlük hakkını kullanarak Kıbrıs Barış Harekatı'nı gerçekleştiren Türkiye Cumhuriyeti Başbakanı kimdir?",
+      "options": {
+        "A": "Süleyman Demirel",
+        "B": "Bülent Ecevit",
+        "C": "Turgut Özal",
+        "D": "İsmet İnönü",
+        "E": "Adnan Menderes"
+      },
+      "correct_answer": "B",
+      "hint": "20 Temmuz 1974 harekatı sırasında CHP-MSP koalisyon hükümetinin başbakanıydı.",
+      "explanation": "20 Temmuz 1974 Kıbrıs Barış Harekatı, Başbakan Bülent Ecevit ve Başbakan Yardımcısı Necmettin Erbakan liderliğindeki hükümet döneminde Türkiye'nin garantörlük hakkına dayanılarak gerçekleştirilmiştir."
+    },
+    {
+      "id": 39,
+      "topic_id": "cagdas_turk_dunya",
+      "topic_name": "Çağdaş Türk ve Dünya Tarihi",
+      "difficulty": "Zor",
+      "question": "Soğuk Savaş döneminde ABD ve SSCB bloklarının dışında kalmayı savunan Bağlantısızlar Hareketi'nin temeli 1955 yılında hangi konferansta atılmıştır?",
+      "options": {
+        "A": "Yalta Konferansı",
+        "B": "Potsdam Konferansı",
+        "C": "Bandung Konferansı",
+        "D": "San Francisco Konferansı",
+        "E": "Helsinki Konferansı"
+      },
+      "correct_answer": "C",
+      "hint": "Endonezya'da Asya ve Afrika ülkelerinin katılımıyla toplanmıştır.",
+      "explanation": "1955 Bandung Konferansı'nda sömürgeciliğe ve süper güçlerin bloklaşmasına karşı barış içinde bir arada yaşama ilkeleri benimsenerek Bağlantısızlar Hareketi'nin zemini oluşturulmuştur."
+    },
+    {
+      "id": 40,
+      "topic_id": "cagdas_turk_dunya",
+      "topic_name": "Çağdaş Türk ve Dünya Tarihi",
+      "difficulty": "Orta",
+      "question": "1991 yılında SSCB'nin dağılmasının ardından bağımsızlığını kazanan Orta Asya ve Kafkasya Türk Cumhuriyetlerinden biri değildir?",
+      "options": {
+        "A": "Azerbaycan",
+        "B": "Kazakistan",
+        "C": "Özbekistan",
+        "D": "Kırgızistan",
+        "E": "Moğolistan"
+      },
+      "correct_answer": "E",
+      "hint": "Bu ülke SSCB üyesi bir cumhuriyet değildi; 1924'ten beri ayrı bir devlet yapısına sahipti.",
+      "explanation": "1991'de SSCB'nin dağılmasıyla Azerbaycan, Kazakistan, Özbekistan, Kırgızistan ve Türkmenistan bağımsızlıklarını ilan etmiştir. Moğolistan ise SSCB cumhuriyetlerinden biri değildi."
+    },
+    {
+      "topic_id": "islamiyet_oncesi",
+      "topic_name": "İslamiyet Öncesi Türk Tarihi",
+      "difficulty": "Orta",
+      "question": "İslamiyet Öncesi Türk devletlerinde hükümdara devlet yönetme yetkisinin Gök Tanrı tarafından verildiğine inanılması ve bu durumun veraset belirsizliği nedeniyle taht kavgalarına yol açması hangi kavramla ifade edilir?",
+      "options": {
+        "A": "Töre",
+        "B": "Kut",
+        "C": "Kurultay",
+        "D": "Ülüş",
+        "E": "Balbal"
+      },
+      "correct_answer": "B",
+      "hint": "Kan yoluyla hanedanın tüm erkek üyelerine geçtiğine inanılırdı.",
+      "explanation": "Kut anlayışına göre yönetme yetkisi Tanrı tarafından verilirdi ve hanedan üyelerinin tamamında kut hakkı sayıldığı için veraset kavgası çıkardı.",
+      "id": 41
+    },
+    {
+      "topic_id": "islamiyet_oncesi",
+      "topic_name": "İslamiyet Öncesi Türk Tarihi",
+      "difficulty": "Kolay",
+      "question": "Orta Asya Türk tarihinde yerleşik hayata geçen, Manihaizm dinini benimseyen ve matbaayı kullanan ilk Türk devleti aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Asya Hun Devleti",
+        "B": "I. Göktürk Devleti",
+        "C": "II. Göktürk Devleti",
+        "D": "Uygurlar",
+        "E": "Avarlar"
+      },
+      "correct_answer": "D",
+      "hint": "Bögü Kağan döneminde din değiştirip şehirleşmeye yönelmişlerdir.",
+      "explanation": "Uygurlar Manihaizm'in etkisiyle tarım, ticaret, şehir mimarisi (Karabalasagun) ve hareketli harfli matbaaya geçerek yerleşik yaşama geçen ilk Türk devleti olmuştur.",
+      "id": 42
+    },
+    {
+      "topic_id": "islamiyet_oncesi",
+      "topic_name": "İslamiyet Öncesi Türk Tarihi",
+      "difficulty": "Orta",
+      "question": "630 yılında başlayan Çin esaretine 682 yılında son vererek II. Göktürk Devleti'ni kuran ve 'devleti derleyip toparlayan' anlamına gelen İlteriş unvanını alan Türk kağanı kimdir?",
+      "options": {
+        "A": "Bumin Kağan",
+        "B": "Kutluk Kağan",
+        "C": "Bilge Kağan",
+        "D": "İstemi Yabgu",
+        "E": "Mete Han"
+      },
+      "correct_answer": "B",
+      "hint": "Veziri Tonyukuk ile birlikte II. Göktürk Devleti'ni kurmuştur.",
+      "explanation": "Kutluk Kağan, 682 yılında Çin egemenliğine son verip II. Göktürk (Kutluk) Devleti'ni kurmuş ve İlteriş unvanını almıştır.",
+      "id": 43
+    },
+    {
+      "topic_id": "islamiyet_oncesi",
+      "topic_name": "İslamiyet Öncesi Türk Tarihi",
+      "difficulty": "Zor",
+      "question": "375 yılında başlayarak Roma İmparatorluğu'nun ikiye ayrılmasına, Avrupa'da Feodalite rejiminin güçlenmesine ve İlk Çağ'ın kapanıp Orta Çağ'ın açılmasına yol açan tarihsel olay hangisidir?",
+      "options": {
+        "A": "Talas Savaşı",
+        "B": "Kavimler Göçü",
+        "C": "Haçlı Seferleri",
+        "D": "İstanbul'un Fethi",
+        "E": "Malazgirt Savaşı"
+      },
+      "correct_answer": "B",
+      "hint": "Balamir önderliğindeki Hunların batıya ilerlemesiyle başlamıştır.",
+      "explanation": "375 Kavimler Göçü sonucu Roma ikiye ayrıldı, Avrupa Hun Devleti kuruldu ve Avrupa'nın etnik/siyasi haritası değişti.",
+      "id": 44
+    },
+    {
+      "topic_id": "islamiyet_oncesi",
+      "topic_name": "İslamiyet Öncesi Türk Tarihi",
+      "difficulty": "Orta",
+      "question": "Orhun Abideleri aşağıdaki devlet adamlarından hangileri adına dikilmiştir?",
+      "options": {
+        "A": "Mete Han - Teoman - Bumin Kağan",
+        "B": "Bilge Kağan - Kültigin - Vezir Tonyukuk",
+        "C": "Attila - Balamir - İstemi Yabgu",
+        "D": "Bögü Kağan - Moyen-çur - Kutluk Bilge",
+        "E": "Tuğrul Bey - Çağrı Bey - Alparslan"
+      },
+      "correct_answer": "B",
+      "hint": "II. Göktürk Devleti döneminin üç büyük ismidir.",
+      "explanation": "VIII. yüzyılda II. Göktürk Devleti döneminde Vezir Tonyukuk, Kültigin ve Bilge Kağan adına Göktürk alfabesiyle dikilmiştir.",
+      "id": 45
+    },
+    {
+      "topic_id": "ilk_turk_islam",
+      "topic_name": "İlk Türk-İslam Devletleri",
+      "difficulty": "Kolay",
+      "question": "Türklerin kitleler halinde İslamiyet'i benimsemeye başlamasına ve Orta Asya'nın Çin egemenliğine girmesinin önlenmesine yol açan 751 tarihli savaş hangisidir?",
+      "options": {
+        "A": "Dandanakan Savaşı",
+        "B": "Talas Savaşı",
+        "C": "Pasinler Savaşı",
+        "D": "Katvan Savaşı",
+        "E": "Miryokefalon Savaşı"
+      },
+      "correct_answer": "B",
+      "hint": "Karluk Türkleri Abbasilere destek vermiştir.",
+      "explanation": "751 Talas Savaşı'nda Karlukların Abbasileri desteklemesiyle Çinliler yenilmiş ve Türk-İslam tarihi başlamıştır.",
+      "id": 46
+    },
+    {
+      "topic_id": "ilk_turk_islam",
+      "topic_name": "İlk Türk-İslam Devletleri",
+      "difficulty": "Orta",
+      "question": "Orta Asya'da İslamiyet'i kabul eden ilk büyük Türk devleti olup Türkçeyi resmi dil olarak koruyan ve Kutadgu Bilig ile Divan-ı Lügati't-Türk eserlerinin yazıldığı devlet hangisidir?",
+      "options": {
+        "A": "Gazneliler",
+        "B": "Karahanlılar",
+        "C": "Büyük Selçuklu",
+        "D": "Tolunoğulları",
+        "E": "Harzemşahlar"
+      },
+      "correct_answer": "B",
+      "hint": "Satuk Buğra Han döneminde İslamiyet'i resmi din olarak kabul ettiler.",
+      "explanation": "Karahanlılar resmi dillerini Türkçe tutmuş, ribat adı verilen ilk kervansarayları yapmış ve Türk-İslam edebiyatının ilk şaheserlerini vermiştir.",
+      "id": 47
+    },
+    {
+      "topic_id": "ilk_turk_islam",
+      "topic_name": "İlk Türk-İslam Devletleri",
+      "difficulty": "Orta",
+      "question": "1176 yılında Anadolu Selçuklu Sultanı II. Kılıç Arslan'ın Bizans'ı yenerek Anadolu'nun kesin olarak Türk yurdu haline gelmesini ('Anadolu'nun tapusu') sağladığı savaş hangisidir?",
+      "options": {
+        "A": "Malazgirt Savaşı",
+        "B": "Pasinler Savaşı",
+        "C": "Miryokefalon Savaşı",
+        "D": "Kösedağ Savaşı",
+        "E": "Yassıçemen Savaşı"
+      },
+      "correct_answer": "C",
+      "hint": "Bizans'ın Türkleri Anadolu'dan atma ümidi bu savaşla tamamen bitmiştir.",
+      "explanation": "1176 Miryokefalon Zaferi ile Bizans savunmaya çekilmiş ve Anadolu'nun Türk yurdu olduğu kesinleşmiştir.",
+      "id": 48
+    },
+    {
+      "topic_id": "ilk_turk_islam",
+      "topic_name": "İlk Türk-İslam Devletleri",
+      "difficulty": "Orta",
+      "question": "1243 yılında Anadolu Selçuklu Devleti'nin İlhanlı Moğollarına yenilerek yıkılış sürecine girmesine ve Anadolu'da II. Beylikler Dönemi'nin başlamasına neden olan savaş hangisidir?",
+      "options": {
+        "A": "Katvan Savaşı",
+        "B": "Kösedağ Savaşı",
+        "C": "Dandanakan Savaşı",
+        "D": "Ankara Savaşı",
+        "E": "Otlukbeli Savaşı"
+      },
+      "correct_answer": "B",
+      "hint": "Baba İshak İsyanı'ndan hemen sonra gerçekleşmiştir.",
+      "explanation": "1243 Kösedağ yenilgisi sonrası Anadolu Selçuklu Devleti Moğol egemenliğine girmiş ve Osmanoğulları dahil II. Türk Beylikleri kurulmuştur.",
+      "id": 49
+    },
+    {
+      "topic_id": "ilk_turk_islam",
+      "topic_name": "İlk Türk-İslam Devletleri",
+      "difficulty": "Zor",
+      "question": "Türk-İslam tarihinde 'Sultan' unvanını kullanan ilk hükümdar olan ve Hindistan üzerine 17 sefer düzenleyerek İslamiyet'i bu coğrafyada yayan hükümdar kimdir?",
+      "options": {
+        "A": "Tuğrul Bey",
+        "B": "Sultan Alparslan",
+        "C": "Gazneli Mahmud",
+        "D": "Satuk Buğra Han",
+        "E": "Nizamülmülk"
+      },
+      "correct_answer": "C",
+      "hint": "Abbasi halifesini Şii Büveyhoğulları baskısından korumuş ve 'Sultan' unvanı almıştır.",
+      "explanation": "Gazneli Mahmud, Türk tarihinde 'Sultan' unvanını ilk kez kullanan hükümdardır ve Biruni'yi 'sarayımın en değerli hazinesi' olarak tanımlamıştır.",
+      "id": 50
+    },
+    {
+      "topic_id": "osmanli_tarihi",
+      "topic_name": "Osmanlı Tarihi",
+      "difficulty": "Kolay",
+      "question": "Osmanlı Devleti'nin kuruluş döneminden itibaren başkentliğini yapan şehirlerin kronolojik sırası aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Bursa - Söğüt - İstanbul - Edirne",
+        "B": "Söğüt - Bursa - Edirne - İstanbul",
+        "C": "Edirne - Bursa - İznik - İstanbul",
+        "D": "Söğüt - Edirne - Bursa - İstanbul",
+        "E": "Konya - Bursa - Edirne - İstanbul"
+      },
+      "correct_answer": "B",
+      "hint": "Fetih yönüne paralel olarak doğudan batıya doğru ilerlemiştir.",
+      "explanation": "Osman Bey Söğüt/Domaniç'te beyliği kurdu; Orhan Bey Bursa'yı (1326), I. Murad Edirne'yi (1363), Fatih ise İstanbul'u (1453) başkent yapmıştır.",
+      "id": 51
+    },
+    {
+      "topic_id": "osmanli_tarihi",
+      "topic_name": "Osmanlı Tarihi",
+      "difficulty": "Orta",
+      "question": "1808 yılında II. Mahmut ile ayanlar arasında imzalanarak padişahın yetkilerini ilk kez kısıtlayan sözleşme aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tanzimat Fermanı",
+        "B": "Islahat Fermanı",
+        "C": "Sened-i İttifak",
+        "D": "Kanun-i Esasi",
+        "E": "Gülhane Hattı"
+      },
+      "correct_answer": "C",
+      "hint": "Alemdar Mustafa Paşa'nın aracılığıyla ayanlarla imzalanmıştır.",
+      "explanation": "1808 Sened-i İttifak, padişah ile ayanlar arasında imzalanan iki taraflı bir sözleşmedir; tüm halka değil ayanlara güvence verir ve padişahın yetkisini ilk kez sınırlar.",
+      "id": 52
+    },
+    {
+      "topic_id": "osmanli_tarihi",
+      "topic_name": "Osmanlı Tarihi",
+      "difficulty": "Orta",
+      "question": "1839 Tanzimat Fermanı ile 1856 Islahat Fermanı arasındaki temel fark aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Tanzimat'ın II. Abdülhamid tarafından ilan edilmesi",
+        "B": "Tanzimat'ın tüm halkı, Islahat'ın ağırlıklı olarak gayrimüslim haklarını kapsaması",
+        "C": "Islahat Fermanı ile Cumhuriyet rejimine geçilmesi",
+        "D": "Tanzimat Fermanı'nın Rus baskısıyla Paris Antlaşması'nda yazılması",
+        "E": "Islahat Fermanı'nın yalnızca Yeniçerilere yönelik olması"
+      },
+      "correct_answer": "B",
+      "hint": "Islahat Fermanı Kırım Savaşı sonrası Paris Konferansı öncesinde gayrimüslimlere yönelik düzenlemeler getirmiştir.",
+      "explanation": "1839 Tanzimat tüm tebaaya eşitlik ve can/mal güvenliği getirirken, 1856 Islahat Fermanı dış baskıyla özellikle gayrimüslim haklarını genişletmiştir.",
+      "id": 53
+    },
+    {
+      "topic_id": "osmanli_tarihi",
+      "topic_name": "Osmanlı Tarihi",
+      "difficulty": "Orta",
+      "question": "1911-1912 Trablusgarp Savaşı sonunda Osmanlı Devleti'nin Kuzey Afrika'daki son toprak parçasını kaybetmesine yol açan antlaşma hangisidir?",
+      "options": {
+        "A": "Londra Antlaşması",
+        "B": "Uşi Antlaşması",
+        "C": "Bükreş Antlaşması",
+        "D": "İstanbul Antlaşması",
+        "E": "Berlin Antlaşması"
+      },
+      "correct_answer": "B",
+      "hint": "Balkan Savaşı çıkınca İsviçre'de İtalya ile imzalanmıştır.",
+      "explanation": "1912 Uşi (Ouchy) Antlaşması ile Trablusgarp ve Bingazi İtalya'ya bırakılmış, On İki Ada da geçici olarak İtalya'ya emanet edilmiştir.",
+      "id": 54
+    },
+    {
+      "topic_id": "osmanli_tarihi",
+      "topic_name": "Osmanlı Tarihi",
+      "difficulty": "Zor",
+      "question": "Osmanlı Devleti'nde dış borçların ödenememesi üzerine 1881 yılında yayımlanan Muharrem Kararnamesi ile alacaklı Avrupa devletleri tarafından kurulan kurum hangisidir?",
+      "options": {
+        "A": "Düyun-ı Umumiye İdaresi",
+        "B": "Reji İdaresi",
+        "C": "Bank-ı Dersaadet",
+        "D": "Ziraat Bankası",
+        "E": "Şura-yı Devlet"
+      },
+      "correct_answer": "A",
+      "hint": "Genel Borçlar İdaresi anlamına gelir ve Osmanlı'nın ekonomik bağımsızlığını zedelemiştir.",
+      "explanation": "1881 Muharrem Kararnamesi sonrasında kurulan Düyun-ı Umumiye, Osmanlı'nın önemli gelir kaynaklarına el koyarak dış borç tahsilatı yapmıştır.",
+      "id": 55
+    },
+    {
+      "topic_id": "osmanli_kultur_medeniyet",
+      "topic_name": "Osmanlı Kültür ve Medeniyeti",
+      "difficulty": "Kolay",
+      "question": "Osmanlı Devleti'nde Divan-ı Hümayun'da maliye ve hazine işlerinden sorumlu olan, bütçeyi hazırlayan Kalemiye sınıfı üyesi hangisidir?",
+      "options": {
+        "A": "Kazasker",
+        "B": "Defterdar",
+        "C": "Nişancı",
+        "D": "Reisülküttab",
+        "E": "Şeyhülislam"
+      },
+      "correct_answer": "B",
+      "hint": "Gelir ve gider defterlerini tutan görevlidir.",
+      "explanation": "Defterdar, Osmanlı maliye teşkilatının başıdır; bütçe, vergi ve hazine işlerinden sorumludur.",
+      "id": 56
+    },
+    {
+      "topic_id": "osmanli_kultur_medeniyet",
+      "topic_name": "Osmanlı Kültür ve Medeniyeti",
+      "difficulty": "Orta",
+      "question": "Osmanlı Devleti'nde fermanlara padişahın tuğrasını çeken, dirlik kayıtlarını tutan ve örfi hukuk konularında bilgi veren Divan üyesi kimdir?",
+      "options": {
+        "A": "Nişancı",
+        "B": "Sadrazam",
+        "C": "Kazasker",
+        "D": "Subaşı",
+        "E": "Beylerbeyi"
+      },
+      "correct_answer": "A",
+      "hint": "Tuğra (nişan) çekmesinden adını alır.",
+      "explanation": "Nişancı, padişah belgelerine tuğra çeker, tahrir defterlerindeki toprak/dirlik kayıtlarını denetler ve örfi hukuka bakar.",
+      "id": 57
+    },
+    {
+      "topic_id": "osmanli_kultur_medeniyet",
+      "topic_name": "Osmanlı Kültür ve Medeniyeti",
+      "difficulty": "Orta",
+      "question": "Osmanlı merkez ordusu olan Kapıkulu Ocaklarına asker yetiştirmek amacıyla Hristiyan ailelerden çocukların alınıp Türk-İslam terbiyesiyle eğitildiği sistem hangisidir?",
+      "options": {
+        "A": "Tımar Sistemi",
+        "B": "Devşirme Sistemi",
+        "C": "İltizam Sistemi",
+        "D": "Malikane Sistemi",
+        "E": "Lonca Teşkilatı"
+      },
+      "correct_answer": "B",
+      "hint": "Seçilen çocuklar önce Anadolu'daki Türk ailelerin yanına, ardından Acemi Oğlanlar Ocağına verilirdi.",
+      "explanation": "Devşirme sistemi sayesinde hem Kapıkulu (Yeniçeri) ordusuna asker hem de Enderun Mektebi aracılığıyla devlet adamı yetiştirilmiştir.",
+      "id": 58
+    },
+    {
+      "topic_id": "osmanli_kultur_medeniyet",
+      "topic_name": "Osmanlı Kültür ve Medeniyeti",
+      "difficulty": "Orta",
+      "question": "Osmanlı Devleti'nde kadı ve müderris atamalarından sorumlu olup aynı zamanda Divan-ı Hümayun'da büyük davalara bakan İlmiye sınıfı üyesi hangisidir?",
+      "options": {
+        "A": "Defterdar",
+        "B": "Kazasker",
+        "C": "Yeniçeri Ağası",
+        "D": "Kaptan-ı Derya",
+        "E": "Reisülküttab"
+      },
+      "correct_answer": "B",
+      "hint": "Anadolu ve Rumeli olmak üzere iki taneydi.",
+      "explanation": "Kazasker (Kadıasker), İlmiye sınıfının Divan'daki temsilcisi olup eğitim (müderris) ve adalet (kadı) atamalarını yapardı.",
+      "id": 59
+    },
+    {
+      "topic_id": "osmanli_kultur_medeniyet",
+      "topic_name": "Osmanlı Kültür ve Medeniyeti",
+      "difficulty": "Zor",
+      "question": "Osmanlı Devleti'nde XVII. yüzyıldan itibaren Tımar sisteminin bozulmasıyla nakit ihtiyacını karşılamak için toprak gelirlerinin peşin para karşılığı açık artırmayla mültezimlere kiralanması sistemine ne ad verilir?",
+      "options": {
+        "A": "Müsadere Sistemi",
+        "B": "İltizam Sistemi",
+        "C": "Gedik Sistemi",
+        "D": "İskan Politikası",
+        "E": "Ekber ve Erşed"
+      },
+      "correct_answer": "B",
+      "hint": "Vergiyi toplayan kişiye 'mültezim' denirdi.",
+      "explanation": "İltizam sistemi hazinenin acil nakit ihtiyacını karşılamış ancak uzun vadede köylü üzerinde vergi baskısına ve ayanların güçlenmesine yol açmıştır.",
+      "id": 60
+    },
+    {
+      "topic_id": "kurtulus_savasi",
+      "topic_name": "Kurtuluş Savaşı",
+      "difficulty": "Kolay",
+      "question": "Milli Mücadele'nin amaç, gerekçe ve yönteminin ('Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır') ilk kez açıklandığı belge hangisidir?",
+      "options": {
+        "A": "Havza Genelgesi",
+        "B": "Amasya Genelgesi",
+        "C": "Erzurum Kongresi",
+        "D": "Sivas Kongresi",
+        "E": "Misak-ı Milli"
+      },
+      "correct_answer": "B",
+      "hint": "22 Haziran 1919'da yayımlanan ihtilal bildirgesi niteliğindeki genelgedir.",
+      "explanation": "Amasya Genelgesi Kurtuluş Savaşı'nın programını çizmiş ve milli egemenlik ilkesine ilk kez vurgu yapmıştır.",
+      "id": 61
+    },
+    {
+      "topic_id": "kurtulus_savasi",
+      "topic_name": "Kurtuluş Savaşı",
+      "difficulty": "Orta",
+      "question": "TBMM'nin kurduğu düzenli ordunun Batı Cephesi'nde kazandığı ilk askerî zafer olan ve sonrasında Teşkilat-ı Esasiye (1921 Anayasası), İstiklal Marşı ile Moskova Antlaşması'na zemin hazırlayan savaş hangisidir?",
+      "options": {
+        "A": "I. İnönü Savaşı",
+        "B": "II. İnönü Savaşı",
+        "C": "Kütahya-Eskişehir Savaşları",
+        "D": "Sakarya Savaşı",
+        "E": "Büyük Taarruz"
+      },
+      "correct_answer": "A",
+      "hint": "Ocak 1921'de gerçekleşmiştir ('Milat' kodlaması: Moskova, İstiklal Marşı, Londra Konferansı, Afgan Dostluk, Teşkilat-ı Esasiye).",
+      "explanation": "I. İnönü Zaferi sonrası TBMM içte ve dışta büyük prestij kazanmış; Londra Konferansı'na davet edilmiş ve 1921 Anayasası kabul edilmiştir.",
+      "id": 62
+    },
+    {
+      "topic_id": "kurtulus_savasi",
+      "topic_name": "Kurtuluş Savaşı",
+      "difficulty": "Orta",
+      "question": "Kütahya-Eskişehir Savaşları sonrasında ordunun acil ihtiyaçlarını halkın desteğiyle karşılamak üzere 7-8 Ağustos 1921'de Başkomutan Mustafa Kemal Paşa tarafından yayımlanan emirler hangisidir?",
+      "options": {
+        "A": "Amasya Tamimi",
+        "B": "Tekalif-i Milliye Emirleri",
+        "C": "Misak-ı İktisadi",
+        "D": "Takrir-i Sükun Kanunu",
+        "E": "Hıyanet-i Vataniye Kanunu"
+      },
+      "correct_answer": "B",
+      "hint": "Sakarya Savaşı öncesinde halktan yiyecek, giyecek ve taşıt desteği toplanmıştır.",
+      "explanation": "Tekalif-i Milliye (Milli Yükümlülükler) Emirleri ile Türk halkı Sakarya ve Büyük Taarruz öncesi ordunun donatılmasını sağlamıştır.",
+      "id": 63
+    },
+    {
+      "topic_id": "kurtulus_savasi",
+      "topic_name": "Kurtuluş Savaşı",
+      "difficulty": "Orta",
+      "question": "İstanbul, Boğazlar ve Doğu Trakya'nın savaş yapılmadan TBMM yönetimine bırakıldığı ve Kurtuluş Savaşı'nın silahlı safhasını sona erdiren antlaşma hangisidir?",
+      "options": {
+        "A": "Mondros Ateşkes Antlaşması",
+        "B": "Mudanya Ateşkes Antlaşması",
+        "C": "Ankara Antlaşması",
+        "D": "Kars Antlaşması",
+        "E": "Sevr Antlaşması"
+      },
+      "correct_answer": "B",
+      "hint": "11 Ekim 1922'de İsmet İnönü tarafından imzalanmıştır.",
+      "explanation": "Mudanya Ateşkes Antlaşması ile Doğu Trakya, İstanbul ve Boğazlar savaşılmadan alınmış ve Osmanlı Devleti hukuken sona ermiştir.",
+      "id": 64
+    },
+    {
+      "topic_id": "kurtulus_savasi",
+      "topic_name": "Kurtuluş Savaşı",
+      "difficulty": "Zor",
+      "question": "Büyük Millet Meclisi'ni tanıyan ve Misak-ı Milli'yi kabul eden ilk İtilaf Devleti (1921 Ankara Antlaşması ile Güney Cephesi'nden çekilen) hangisidir?",
+      "options": {
+        "A": "İngiltere",
+        "B": "İtalya",
+        "C": "Fransa",
+        "D": "Yunanistan",
+        "E": "ABD"
+      },
+      "correct_answer": "C",
+      "hint": "Sakarya Zaferi'nin ardından 20 Ekim 1921'de Ankara Antlaşması'nı imzalamıştır.",
+      "explanation": "Fransa, 1921 Ankara Antlaşması ile TBMM'yi resmen tanıyan ilk İtilaf Devleti olmuş ve Güney Cephesi kapanmıştır.",
+      "id": 65
+    },
+    {
+      "topic_id": "ataturk_ilke_inkilap",
+      "topic_name": "Atatürk İlke ve İnkılapları",
+      "difficulty": "Kolay",
+      "question": "Türk kadınlarına aile hukukunda, miras, boşanma, şahitlik ve velayet konularında erkeklerle eşit haklar sağlayan ve Mecelle'nin yerine 1926'da kabul edilen kanun hangisidir?",
+      "options": {
+        "A": "Teşvik-i Sanayi Kanunu",
+        "B": "Türk Medeni Kanunu",
+        "C": "Tevhid-i Tedrisat Kanunu",
+        "D": "Soyadı Kanunu",
+        "E": "Kabotaj Kanunu"
+      },
+      "correct_answer": "B",
+      "hint": "İsviçre Medeni Kanunu örnek alınarak hazırlanmıştır; siyasi haklar bu kanunla değil sonradan verilmiştir.",
+      "explanation": "17 Şubat 1926 Türk Medeni Kanunu kadınlara toplumsal ve ekonomik eşitlik getirmiştir (seçme-seçilme gibi siyasi haklar 1930-1934'te verilmiştir).",
+      "id": 66
+    },
+    {
+      "topic_id": "ataturk_ilke_inkilap",
+      "topic_name": "Atatürk İlke ve İnkılapları",
+      "difficulty": "Orta",
+      "question": "1 Temmuz 1926'da yürürlüğe giren ve Türk kara sularında yolcu ve yük taşıma hakkını yalnızca Türk vatandaşlarına ve Türk bayraklı gemilere tanıyan kanun doğrudan hangi Atatürk ilkesiyle ilgilidir?",
+      "options": {
+        "A": "Devletçilik",
+        "B": "Milliyetçilik",
+        "C": "Laiklik",
+        "D": "Cumhuriyetçilik",
+        "E": "İnkılapçılık"
+      },
+      "correct_answer": "B",
+      "hint": "Kabotaj Kanunu ile denizlerimizdeki yabancı tekeli kaldırılmıştır.",
+      "explanation": "Kabotaj Kanunu, deniz ticaretimizi millileştirdiği ve ekonomik bağımsızlığı pekiştirdiği için doğrudan Milliyetçilik ilkesi kapsamındadır.",
+      "id": 67
+    },
+    {
+      "topic_id": "ataturk_ilke_inkilap",
+      "topic_name": "Atatürk İlke ve İnkılapları",
+      "difficulty": "Orta",
+      "question": "3 Mart 1924 tarihinde Halifeliğin kaldırıldığı gün aynı anda kabul edilen diğer önemli düzenlemeler arasında aşağıdakilerden hangisi yer alır?",
+      "options": {
+        "A": "Harf İnkılabı",
+        "B": "Tevhid-i Tedrisat Kanunu",
+        "C": "Soyadı Kanunu",
+        "D": "Kabotaj Kanunu",
+        "E": "Aşar Vergisinin Kaldırılması"
+      },
+      "correct_answer": "B",
+      "hint": "Eğitimin birleştirilmesi kanunudur; aynı gün Şeriye ve Evkaf Vekaleti ile Erkan-ı Harbiye Vekaleti de kaldırılmıştır.",
+      "explanation": "3 Mart 1924 tarihinde Halifelik kaldırılmış, Tevhid-i Tedrisat Kanunu çıkarılmış ve ordu siyasetten ayrılmıştır.",
+      "id": 68
+    },
+    {
+      "topic_id": "ataturk_ilke_inkilap",
+      "topic_name": "Atatürk İlke ve İnkılapları",
+      "difficulty": "Orta",
+      "question": "1925 yılında köylünün üzerindeki ağır vergi yükünü kaldırarak tarımsal üretimi teşvik etmek amacıyla yürürlükten kaldırılan Aşar Vergisi hangi Atatürk ilkesiyle doğrudan ilişkilidir?",
+      "options": {
+        "A": "Laiklik",
+        "B": "Halkçılık",
+        "C": "Cumhuriyetçilik",
+        "D": "Devletçilik",
+        "E": "Milliyetçilik"
+      },
+      "correct_answer": "B",
+      "hint": "Sosyal devlet anlayışı ve köylüye eşitlik/destek ilkesidir.",
+      "explanation": "Aşar vergisinin kaldırılması köylüyü ekonomik baskıdan kurtarıp toplumsal refahı hedeflediği için Halkçılık ilkesinin en somut örneklerindendir.",
+      "id": 69
+    },
+    {
+      "topic_id": "ataturk_ilke_inkilap",
+      "topic_name": "Atatürk İlke ve İnkılapları",
+      "difficulty": "Zor",
+      "question": "Türk kadınlarına siyasi haklar verilme sırasını gösteren 'BMV' (034) kodlaması sırasıyla hangi yıllara ve haklara karşılık gelir?",
+      "options": {
+        "A": "1926 Medeni - 1930 Muhtar - 1934 Belediye",
+        "B": "1930 Belediye - 1933 Muhtarlık - 1934 Milletvekilliği",
+        "C": "1924 Milletvekilliği - 1930 Belediye - 1934 Muhtarlık",
+        "D": "1930 Muhtarlık - 1933 Belediye - 1934 Milletvekilliği",
+        "E": "1928 Belediye - 1932 Muhtarlık - 1936 Milletvekilliği"
+      },
+      "correct_answer": "B",
+      "hint": "B=Belediye (1930), M=Muhtarlık (1933), V=Vekillik (1934).",
+      "explanation": "Türk kadınına 1930'da Belediye, 1933'te Muhtarlık ve 5 Aralık 1934'te Milletvekili seçme ve seçilme hakkı tanınmıştır.",
+      "id": 70
+    },
+    {
+      "topic_id": "cumhuriyet_donemi",
+      "topic_name": "Cumhuriyet Dönemi",
+      "difficulty": "Kolay",
+      "question": "Türkiye Cumhuriyeti tarihinin ilk muhalefet partisi olup 1924'te Kazım Karabekir, Ali Fuat Cebesoy, Rauf Orbay ve Adnan Adıvar tarafından kurulan parti hangisidir?",
+      "options": {
+        "A": "Serbest Cumhuriyet Fırkası",
+        "B": "Terakkiperver Cumhuriyet Fırkası",
+        "C": "Demokrat Parti",
+        "D": "Halk Fırkası",
+        "E": "Ahali Cumhuriyet Fırkası"
+      },
+      "correct_answer": "B",
+      "hint": "1925 Şeyh Sait İsyanı sonrası Takrir-i Sükun döneminde kapatılmıştır.",
+      "explanation": "17 Kasım 1924'te kurulan Terakkiperver Cumhuriyet Fırkası, Cumhuriyet döneminin ilk muhalefet partisidir.",
+      "id": 71
+    },
+    {
+      "topic_id": "cumhuriyet_donemi",
+      "topic_name": "Cumhuriyet Dönemi",
+      "difficulty": "Orta",
+      "question": "1934 yılında Türkiye, Yunanistan, Yugoslavya ve Romanya arasında batı sınırlarının güvenliğini korumak ve Almanya-İtalya yayılmacılığına karşı dayanışma sağlamak için imzalanan ittifak hangisidir?",
+      "options": {
+        "A": "Sadabat Paktı",
+        "B": "Balkan Antantı",
+        "C": "Küçük Antant",
+        "D": "Briand-Kellogg Paktı",
+        "E": "Locarno Antlaşması"
+      },
+      "correct_answer": "B",
+      "hint": "'TayYaR' (Türkiye, Yugoslavya, Yunanistan, Romanya) kısaltmasıyla hatırlanır.",
+      "explanation": "9 Şubat 1934 Balkan Antantı ile Türkiye batı sınırlarını güvence altına almıştır (Bulgaristan revizyonist politikası nedeniyle katılmamıştır).",
+      "id": 72
+    },
+    {
+      "topic_id": "cumhuriyet_donemi",
+      "topic_name": "Cumhuriyet Dönemi",
+      "difficulty": "Orta",
+      "question": "1926 Ankara Antlaşması ile Musul'un İngiliz mandasındaki Irak'a bırakılmasına ve bölgede sınır güvenliği sorununa zemin hazırlayan, 1925 yılında Doğu Anadolu'da çıkan isyan hangisidir?",
+      "options": {
+        "A": "Menemen Olayı",
+        "B": "Şeyh Sait İsyanı",
+        "C": "Nasturi İsyanı",
+        "D": "Çerkez Ethem İsyanı",
+        "E": "Anzavur İsyanı"
+      },
+      "correct_answer": "B",
+      "hint": "İsyan sonrası Takrir-i Sükun Kanunu çıkarılmış ve İstiklal Mahkemeleri kurulmuştur.",
+      "explanation": "1925 Şeyh Sait İsyanı rejime ve laikliğe yönelik ilk büyük ayaklanma olup, Türkiye'nin Musul üzerindeki askerî harekat imkanını kısıtlamıştır.",
+      "id": 73
+    },
+    {
+      "topic_id": "cumhuriyet_donemi",
+      "topic_name": "Cumhuriyet Dönemi",
+      "difficulty": "Orta",
+      "question": "1929 Dünya Ekonomik Bunalımı sonrası liberal politikaların yetersiz kalması üzerine 1930'lu yıllarda devlet eliyle sanayileşme (Devletçilik) kapsamında hazırlanan ve Sümerbank gibi fabrikaların kurulduğu plan hangisidir?",
+      "options": {
+        "A": "İzmir İktisat Kongresi",
+        "B": "I. Beş Yıllık Sanayi Planı",
+        "C": "Teşvik-i Sanayi Kanunu",
+        "D": "Marshall Planı",
+        "E": "Düyun-ı Umumiye Planı"
+      },
+      "correct_answer": "B",
+      "hint": "1934-1938 yılları arasında uygulanmış ve başarıya ulaşmıştır.",
+      "explanation": "I. Beş Yıllık Sanayi Planı (1934–1938) kapsamında Kayseri, Nazilli, Ereğli dokuma fabrikaları, Paşabahçe cam ve Karabük demir-çelik yatırımları planlanmıştır.",
+      "id": 74
+    },
+    {
+      "topic_id": "cumhuriyet_donemi",
+      "topic_name": "Cumhuriyet Dönemi",
+      "difficulty": "Zor",
+      "question": "1932 yılında Türkiye'nin barışçı dış politikası gereği İspanya'nın teklifi ve Yunanistan'ın desteğiyle üye olduğu uluslararası örgüt aşağıdakilerden hangisidir?",
+      "options": {
+        "A": "Birleşmiş Milletler",
+        "B": "Milletler Cemiyeti",
+        "C": "NATO",
+        "D": "Avrupa Konseyi",
+        "E": "Balkan Paktı"
+      },
+      "correct_answer": "B",
+      "hint": "Musul sorunu döneminde bu örgüte güvenilmediği için geç üye olunmuştur.",
+      "explanation": "Türkiye, 18 Temmuz 1932'de davet üzerine Milletler Cemiyeti'ne üye olarak 'Yurtta sulh, cihanda sulh' ilkesini uluslararası alanda pekiştirmiştir.",
+      "id": 75
+    },
+    {
+      "topic_id": "cagdas_turk_dunya",
+      "topic_name": "Çağdaş Türk ve Dünya Tarihi",
+      "difficulty": "Kolay",
+      "question": "II. Dünya Savaşı sonunda 1945 yılında Birleşmiş Milletler'in kurucu üyeleri arasında yer almak amacıyla Türkiye kime karşı kağıt üzerinde savaş ilan etmiştir?",
+      "options": {
+        "A": "İngiltere ve Fransa",
+        "B": "Almanya ve Japonya",
+        "C": "SSCB ve Çin",
+        "D": "ABD ve Kanada",
+        "E": "İspanya ve Portekiz"
+      },
+      "correct_answer": "B",
+      "hint": "Yalta Konferansı kararı gereği 1 Mart 1945'e kadar Mihver devletlere savaş ilan edenler San Francisco Konferansı'na çağrılacaktı.",
+      "explanation": "Türkiye 23 Şubat 1945'te Almanya ve Japonya'ya savaş ilan ederek San Francisco Konferansı'nda BM kurucu üyeliği hakkını elde etmiştir.",
+      "id": 76
+    },
+    {
+      "topic_id": "cagdas_turk_dunya",
+      "topic_name": "Çağdaş Türk ve Dünya Tarihi",
+      "difficulty": "Orta",
+      "question": "Soğuk Savaş döneminde ABD ve Batı Bloğu'nun 1949'da NATO'yu kurmasına karşılık SSCB önderliğindeki Doğu Bloğu devletlerinin 1955'te oluşturduğu askerî ittifak hangisidir?",
+      "options": {
+        "A": "COMECON",
+        "B": "Cominform",
+        "C": "Varşova Paktı",
+        "D": "Bağdat Paktı",
+        "E": "CENTO"
+      },
+      "correct_answer": "C",
+      "hint": "Polonya'nın başkentinde imzalanmış ve 1991'de dağılmıştır.",
+      "explanation": "Varşova Paktı (1955), Batı Almanya'nın NATO'ya kabul edilmesi üzerine SSCB ve Doğu Avrupa ülkeleri arasında kurulan askerî bloktur.",
+      "id": 77
+    },
+    {
+      "topic_id": "cagdas_turk_dunya",
+      "topic_name": "Çağdaş Türk ve Dünya Tarihi",
+      "difficulty": "Orta",
+      "question": "II. Dünya Savaşı yıllarında Türkiye'de İsmet İnönü hükümeti tarafından olağanüstü savaş koşullarından yararlanarak haksız kazanç sağlayanlardan alınmak üzere 1942'de çıkarılan vergi kanunu hangisidir?",
+      "options": {
+        "A": "Aşar Vergisi",
+        "B": "Varlık Vergisi",
+        "C": "Tekalif-i Milliye",
+        "D": "Çiftbozan Vergisi",
+        "E": "Avarız Vergisi"
+      },
+      "correct_answer": "B",
+      "hint": "1944 yılında yürürlükten kaldırılmıştır.",
+      "explanation": "1942 Varlık Vergisi, II. Dünya Savaşı'nın yol açtığı ekonomik darlık ve karaborsacılık ortamında bir defaya mahsus çıkarılmıştır.",
+      "id": 78
+    },
+    {
+      "topic_id": "cagdas_turk_dunya",
+      "topic_name": "Çağdaş Türk ve Dünya Tarihi",
+      "difficulty": "Orta",
+      "question": "1948 yılında ABD Dışişleri Bakanı George Marshall'ın adıyla Avrupa ülkelerinin savaş sonrası ekonomik kalkınması amacıyla başlatılan ve Türkiye'nin de yararlandığı ekonomik destek programı hangisidir?",
+      "options": {
+        "A": "Molotov Planı",
+        "B": "Marshall Planı",
+        "C": "Eisenhower Doktrini",
+        "D": "Schuman Planı",
+        "E": "Dawes Planı"
+      },
+      "correct_answer": "B",
+      "hint": "Truman Doktrini'nin ekonomik devamı niteliğindedir.",
+      "explanation": "Marshall Planı kapsamında Türkiye tarım makineleri (traktör) ve altyapı alanlarında ekonomik yardım almıştır.",
+      "id": 79
+    },
+    {
+      "topic_id": "cagdas_turk_dunya",
+      "topic_name": "Çağdaş Türk ve Dünya Tarihi",
+      "difficulty": "Zor",
+      "question": "Orta Asya Türklerinin Sovyet Rusya'nın baskıcı politikalarına karşı 1918–1931 yılları arasında yürüttüğü ve Enver Paşa'nın da katılarak şehit olduğu bağımsızlık mücadelesine verilen ad nedir?",
+      "options": {
+        "A": "Ceditçilik Hareketi",
+        "B": "Basmacı Hareketi",
+        "C": "Kuvay-ı Milliye",
+        "D": "Gaspıralı Hareketi",
+        "E": "Alaș Orda"
+      },
+      "correct_answer": "B",
+      "hint": "Türkistan bağımsızlık mücadelesidir; Sovyetler hareketi küçümsemek için bu adı kullanmıştır.",
+      "explanation": "Basmacı Hareketi, Türkistan'da Sovyet hakimiyetine karşı yürütülen milli direniştir; Zeki Velidi Togan ve Enver Paşa bu mücadelede yer almıştır.",
+      "id": 80
+    }
+  ]
+}

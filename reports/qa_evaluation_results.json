@@ -1,0 +1,237 @@
+{
+  "model_architecture": {
+    "vocab_size": 36797,
+    "embedding_dim": 64,
+    "hidden_dim": 64,
+    "dropout": 0.35,
+    "arch": "gru",
+    "bidirectional": true
+  },
+  "split_info": {
+    "train_size": 16520,
+    "val_size": 2831,
+    "test_size": 2849,
+    "train_pairs": 49560,
+    "val_pairs": 5662,
+    "best_epoch": 4,
+    "best_val_loss": 0.614053,
+    "best_val_acc": 0.677852,
+    "device_used": "mps"
+  },
+  "test_pool_size": 2849,
+  "test_pairs_count": 5698,
+  "tfidf_baseline": {
+    "retrieval": {
+      "recall_at_1": 0.2868,
+      "recall_at_3": 0.4272,
+      "recall_at_5": 0.4907,
+      "mrr_at_5": 0.3619
+    },
+    "pairwise": {
+      "accuracy": 0.675,
+      "precision": 0.6666,
+      "recall": 0.7002,
+      "f1_score": 0.683,
+      "threshold": 0.08
+    },
+    "confusion_matrix": [
+      [
+        1851,
+        998
+      ],
+      [
+        854,
+        1995
+      ]
+    ]
+  },
+  "pytorch_bigru": {
+    "retrieval": {
+      "recall_at_1": 0.185,
+      "recall_at_3": 0.3401,
+      "recall_at_5": 0.4349,
+      "mrr_at_5": 0.2725
+    },
+    "pairwise": {
+      "accuracy": 0.6925,
+      "precision": 0.6503,
+      "recall": 0.8329,
+      "f1_score": 0.7304,
+      "threshold": 0.5
+    },
+    "confusion_matrix": [
+      [
+        1573,
+        1276
+      ],
+      [
+        476,
+        2373
+      ]
+    ]
+  },
+  "training_history": {
+    "train_loss": [
+      0.925732,
+      0.820922,
+      0.688074,
+      0.591294,
+      0.507185,
+      0.447725,
+      0.397992,
+      0.332072
+    ],
+    "val_loss": [
+      0.694997,
+      0.641466,
+      0.661448,
+      0.614053,
+      0.772884,
+      0.648637,
+      0.693961,
+      0.78568
+    ],
+    "train_acc": [
+      0.481659,
+      0.579177,
+      0.692938,
+      0.762631,
+      0.807365,
+      0.837793,
+      0.86019,
+      0.887732
+    ],
+    "val_acc": [
+      0.530555,
+      0.608266,
+      0.63988,
+      0.677852,
+      0.66125,
+      0.691099,
+      0.703638,
+      0.701872
+    ]
+  },
+  "sample_matches": [
+    {
+      "question": "üçgenler zinciri metodunu uygulayabilmek için neler gerekir?",
+      "true_topic": "İlk Türk-İslam Devletleri",
+      "true_source": "TQuAD",
+      "expected_answer": "belirli astronomik bilgilerin dışında, trigonometrik kurallara hakim olmak",
+      "predicted_answer": "belirli astronomik bilgilerin dışında, trigonometrik kurallara hakim olmak",
+      "predicted_source": "TQuAD",
+      "confidence": 0.6106,
+      "exact_hit": true
+    },
+    {
+      "question": "Sidi Ali ye göre bir deniz seferi ancak hangi aletler yardımıyla gerçekleştirilebilir ?",
+      "true_topic": "Türk ve İslam Bilim Tarihi (TQuAD)",
+      "true_source": "TQuAD",
+      "expected_answer": "harita, pusula, pergel, usturlap ve quadrant",
+      "predicted_answer": "sefer hazırlıklarının başlanması",
+      "predicted_source": "TurHistQuAD",
+      "confidence": 0.7294,
+      "exact_hit": false
+    },
+    {
+      "question": "Osmanlı Amirali Sidi Ali nin Kitab el-Muhit eseri kimlerin bir çok kitabını özetlemiştir ?",
+      "true_topic": "Osmanlı Kültür ve Medeniyeti",
+      "true_source": "TQuAD",
+      "expected_answer": "İbn Macid ve Süleyman el-Mehri’nin",
+      "predicted_answer": "hafif hava cereyanında da dönebilmesi",
+      "predicted_source": "TQuAD",
+      "confidence": 0.884,
+      "exact_hit": false
+    },
+    {
+      "question": "Galen’in çevirisinin adı nedir?",
+      "true_topic": "Türk ve İslam Bilim Tarihi (TQuAD)",
+      "true_source": "TQuAD",
+      "expected_answer": "Galeni de oculis liber a Demetrio translatus",
+      "predicted_answer": "Eserin ayrıca William de Lune’nun yaptığı bir başka çevirisi daha vardır.",
+      "predicted_source": "TQuAD",
+      "confidence": 0.8347,
+      "exact_hit": false
+    },
+    {
+      "question": "Schipperges’e göre, doğrudan doğruya Bathlı Adelard’ın geleneğini kim izlemiştir?",
+      "true_topic": "Türk ve İslam Bilim Tarihi (TQuAD)",
+      "true_source": "TQuAD",
+      "expected_answer": "Robertus Ketenensis",
+      "predicted_answer": "Robertus Ketenensis",
+      "predicted_source": "TQuAD",
+      "confidence": 0.941,
+      "exact_hit": true
+    },
+    {
+      "question": "Kaybolduğu varsayılan matematik coğrafyanın Yunanca orijinalini kim tarafından bulundu?",
+      "true_topic": "Türk ve İslam Bilim Tarihi (TQuAD)",
+      "true_source": "TQuAD",
+      "expected_answer": "Bizanslı Maximos Planudes",
+      "predicted_answer": "el-Fergani’nin",
+      "predicted_source": "TQuAD",
+      "confidence": 0.9164,
+      "exact_hit": false
+    },
+    {
+      "question": "Matematik coğrafyanın Latince çevirisi kim tarafından yapıldı?",
+      "true_topic": "Türk ve İslam Bilim Tarihi (TQuAD)",
+      "true_source": "TQuAD",
+      "expected_answer": "Jacopo Angeli",
+      "predicted_answer": "Eserin ayrıca William de Lune’nun yaptığı bir başka çevirisi daha vardır.",
+      "predicted_source": "TQuAD",
+      "confidence": 0.7144,
+      "exact_hit": false
+    },
+    {
+      "question": "Muḥammed b. Cābir el-Battānī ’nin astronomi elkitabı çevirisini ilk kez kim tarafından yapılmıştır?",
+      "true_topic": "Türk ve İslam Bilim Tarihi (TQuAD)",
+      "true_source": "TQuAD",
+      "expected_answer": "Tivolili Plato’nun çevirisi",
+      "predicted_answer": "Nasiriler",
+      "predicted_source": "TQuAD",
+      "confidence": 0.9217,
+      "exact_hit": false
+    },
+    {
+      "question": "Muḥammed b. Cābir el-Battānī ’nin astronomi elkitabı çevirisini ikinci kez kim tarafından yapılmıştır?",
+      "true_topic": "Türk ve İslam Bilim Tarihi (TQuAD)",
+      "true_source": "TQuAD",
+      "expected_answer": "Robertus Ketenensis’in çevirisi",
+      "predicted_answer": "Nasiriler",
+      "predicted_source": "TQuAD",
+      "confidence": 0.9223,
+      "exact_hit": false
+    },
+    {
+      "question": "Arap-İslam kültür dünyasının matematiksel coğrafya alanında ulaştığı kazanımların Avrupa tarafından adım adım alındığının ve benimsendiğinin daha belirgin izlerine kim tarafından anlaşılmıştır?",
+      "true_topic": "Türk ve İslam Bilim Tarihi (TQuAD)",
+      "true_source": "TQuAD",
+      "expected_answer": "Dante Alighieri",
+      "predicted_answer": "el-Fergani’nin",
+      "predicted_source": "TQuAD",
+      "confidence": 0.9322,
+      "exact_hit": false
+    },
+    {
+      "question": "Dante Alighieri kosmografisi de kimin el kitabından yararlanmıştır?",
+      "true_topic": "Türk ve İslam Bilim Tarihi (TQuAD)",
+      "true_source": "TQuAD",
+      "expected_answer": "el-Fergani’nin",
+      "predicted_answer": "İlahi Komedya’daki",
+      "predicted_source": "TQuAD",
+      "confidence": 0.916,
+      "exact_hit": false
+    },
+    {
+      "question": "Dante’nin Arap kaynaklara bağlı olduğunun ve muhtemelen elinin altında bir Arap haritası bulunduğunun işaretleri hangi eserdeki bilgilerden anlaşılır?",
+      "true_topic": "Türk ve İslam Bilim Tarihi (TQuAD)",
+      "true_source": "TQuAD",
+      "expected_answer": "İlahi Komedya’daki",
+      "predicted_answer": "tarih öncesi çağlarda yaşamış bir medeniyetten kalma bir haritadan ya da uzaylılardan",
+      "predicted_source": "TQuAD",
+      "confidence": 0.88,
+      "exact_hit": false
+    }
+  ]
+}

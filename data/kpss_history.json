@@ -1,0 +1,297 @@
+{
+  "metadata": {
+    "title": "KPSS Tarih Bilgi Havuzu",
+    "version": "1.0",
+    "scope": "KPSS Genel Kültür - Tarih dersi 8 ana konu başlığı için hazırlanmış akademik eğitim bilgi havuzu.",
+    "sources": [
+      "MEB Ortaöğretim Tarih ve T.C. İnkılap Tarihi ve Atatürkçülük Ders Kitapları müfredat çerçevesi",
+      "ÖSYM KPSS Genel Kültür (Tarih) Sınav Konu Dağılımı",
+      "Türk Tarih Kurumu temel kronolojik başvuru çerçevesi"
+    ],
+    "limitations": [
+      "Bu bilgi havuzu üniversite Derin Öğrenme dersi dönem projesi kapsamında sınırlı ve seçilmiş temel konuları içerir; tüm akademik tarih literatürünü kapsamaz.",
+      "Chatbot, bilgi havuzunda yer almayan veya düşük güven skorlu sorularda tahmin yürütmek yerine kullanıcıdan netleştirme ister.",
+      "Sınav hazırlığında güncel ÖSYM kılavuzları ve MEB ders kitapları esas alınmalıdır."
+    ]
+  },
+  "topics": [
+    {
+      "id": "islamiyet_oncesi",
+      "title": "İslamiyet Öncesi Türk Tarihi",
+      "intent": "tarih_konusu",
+      "keywords": [
+        "islamiyet öncesi", "orta asya", "asya hun", "hun", "mete han", "göktürk", "köktürk",
+        "orhun", "uygur", "kut", "töre", "kurultay", "toy", "ikili teşkilat", "ergenekon",
+        "bozkır", "manihaizm", "balbal", "kurgan", "kavimler göçü", "bumin kağan", "bilge kağan"
+      ],
+      "summary": "İslamiyet Öncesi Türk Tarihi, Orta Asya bozkırlarında kurulan Asya Hun, I. ve II. Göktürk (Köktürk) ve Uygur devletlerinin siyasi, sosyal ve kültürel yapısını inceler.",
+      "detailed_explanation": "Orta Asya'da bilinen ilk teşkilatlı Türk devleti Asya Hun Devleti'dir (başkenti Ötüken). Mete Han döneminde ordu onlu sisteme göre düzenlenmiş ve Türk boyları tek çatı altında toplanmıştır. I. Göktürk Devleti 'Türk' adıyla kurulan ilk devlettir (Bumin Kağan). II. Göktürk (Kutluk) Devleti döneminde Türk tarihinin ve edebiyatının ilk yazılı belgeleri olan Orhun Abideleri (Bilge Kağan, Kültigin ve Vezir Tonyukuk adına) dikilmiştir. Uygurlar ise Manihaizm dininin etkisiyle yerleşik hayata geçmiş, matbaa, kağıt ve hareketli harf sistemini kullanmışlardır. Devlet yönetiminde 'Kut' (yönetme yetkisinin Tanrı tarafından verilmesi), 'Kurultay' (devlet meclisi) ve yazılı olmayan hukuk kuralları 'Töre' temel unsurlardır.",
+      "key_points": [
+        "Onlu ordu sistemi Mete Han tarafından Asya Hun Devleti'nde uygulanmıştır.",
+        "İlk kez 'Türk' adını devlet adı olarak kullanan devlet I. Göktürk Devleti'dir.",
+        "Orhun Kitabeleri (VIII. yüzyıl), II. Göktürk Devleti döneminde dikilmiştir.",
+        "Yerleşik hayata geçen ilk Türk devleti Uygurlardır.",
+        "Kut anlayışı veraset sisteminde belirsizliğe ve taht kavgalarına yol açmıştır."
+      ],
+      "subtopics": [
+        {
+          "title": "Asya Hun Devleti ve Mete Han",
+          "keywords": ["asya hun", "mete han", "onlu sistem", "ötüken", "kavimler göçü"],
+          "summary": "Asya Hun Devleti, Orta Asya'da kurulan ilk büyük Türk devletidir ve Mete Han döneminde en güçlü çağını yaşamıştır.",
+          "detailed_explanation": "Teoman tarafından bilinen ilk hükümdarlıkla tarih sahnesine çıkan Asya Hun Devleti, Mete Han döneminde Çin'i vergiye bağlamış ve İpek Yolu hakimiyeti için mücadele etmiştir. Mete Han'ın kurduğu onlu teşkilat (onbaşı, yüzbaşı, binbaşı, tümenbaşı) sonraki tüm Türk devletlerine ve dünya ordularına örnek olmuştur. Hunların batıya göçü sonucunda 375 yılında Kavimler Göçü başlamış, Roma İmparatorluğu ikiye ayrılmıştır."
+        },
+        {
+          "title": "Göktürkler ve Orhun Abideleri",
+          "keywords": ["göktürk", "köktürk", "orhun", "bilge kağan", "kültigin", "tonyukuk", "bumin"],
+          "summary": "Göktürkler Türk adıyla kurulan ilk devlet olup, II. Göktürk döneminde Orhun Abideleri'ni bırakmışlardır.",
+          "detailed_explanation": "552'de Bumin Kağan tarafından kurulan I. Göktürk Devleti, İstemi Yabgu ile batı siyasetini yürütmüştür. II. Göktürk (Kutluk) Devleti döneminde dikilen Orhun Abideleri, Göktürk alfabesiyle yazılmış ilk Türkçe yazılı kaynaklardır ve siyasetname özelliği taşır."
+        },
+        {
+          "title": "Uygurlar ve Yerleşik Yaşam",
+          "keywords": ["uygur", "yerleşik", "manihaizm", "matbaa", "karabalsagun", "fresk"],
+          "summary": "Uygurlar Manihaizm dinini benimseyerek konargöçer yaşamdan yerleşik şehir kültürüne geçen ilk Türk devletidir.",
+          "detailed_explanation": "744'te Kutluk Bilge Kül Kağan tarafından kurulan Uygurlar, Bögü Kağan döneminde Manihaizm'i kabul etmiştir. Tarım, ticaret, mimari, tiyatro ve matbaacılıkta ilerlemiş; Karabalasagun ve Turfan gibi şehirler kurmuşlardır."
+        }
+      ]
+    },
+    {
+      "id": "ilk_turk_islam",
+      "title": "İlk Türk-İslam Devletleri",
+      "intent": "tarih_konusu",
+      "keywords": [
+        "karahanlı", "gazneli", "büyük selçuklu", "selçuklu", "malazgirt", "dandanakan",
+        "tuğrul bey", "alparslan", "melikşah", "nizamülmülk", "nizamiye", "ikta",
+        "divan-ı lügat", "kutadgu bilig", "atabetül hakayık", "divan-ı hikmet", "anadolu selçuklu",
+        "miryokefalon", "türk islam", "talas"
+      ],
+      "summary": "751 Talas Savaşı sonrası Türklerin İslamiyet'i kabulüyle kurulan Karahanlılar, Gazneliler, Büyük Selçuklu ve Türkiye (Anadolu) Selçuklu dönemlerini kapsar.",
+      "detailed_explanation": "751 Talas Savaşı, Türk-İslam tarihinin başlangıcı kabul edilir. Orta Asya'da kurulan ilk Müslüman Türk devleti Karahanlılardır; resmi dilleri Türkçe olup Kutadgu Bilig (Yusuf Has Hacib) ve Divan-ı Lügati't-Türk (Kaşgarlı Mahmud) bu dönemde yazılmıştır. Gazneli Mahmud 'Sultan' unvanını kullanan ilk Türk hükümdardır. Büyük Selçuklu Devleti 1040 Dandanakan Savaşı ile resmen kurulmuş, Sultan Alparslan'ın 1071 Malazgirt Zaferi ile Anadolu'nun kapıları Türklere açılmıştır. Nizamülmülk tarafından kurulan Nizamiye Medreseleri ve geliştirilen İkta sistemi devlet teşkilatında belirleyici olmuştur. 1176 Miryokefalon Zaferi ile Anadolu kesin olarak Türk yurdu haline gelmiştir.",
+      "key_points": [
+        "751 Talas Savaşı ile Türkler kitleler halinde İslamiyet'i benimsemeye başlamıştır.",
+        "Karahanlılar döneminde Türkçe resmi dil olarak korunmuştur.",
+        "1040 Dandanakan Savaşı Büyük Selçuklu'nun kuruluşunu, Gaznelilerin gerilemesini sağlamıştır.",
+        "1071 Malazgirt Savaşı Anadolu'nun kapılarını Türklere açmıştır.",
+        "1176 Miryokefalon Savaşı Anadolu'nun tapusu olarak bilinir."
+      ],
+      "subtopics": [
+        {
+          "title": "Karahanlılar ve İlk Türk-İslam Eserleri",
+          "keywords": ["karahanlı", "kutadgu bilig", "kaşgarlı", "divan-ı lügat", "yusuf has hacib", "ahmet yesevi"],
+          "summary": "Karahanlılar Orta Asya'da İslamiyet'i kabul eden ilk büyük Türk devleti olup Türkçeyi resmi dil olarak sürdürmüştür.",
+          "detailed_explanation": "Satuk Buğra Han döneminde İslamiyet'i kabul eden Karahanlılar, ribat adı verilen ilk kervansarayları ve burslu öğrencilik sistemini kurmuştur. Yusuf Has Hacib'in Kutadgu Bilig'i ilk Türk-İslam siyasetnamesi, Kaşgarlı Mahmud'un Divan-ı Lügati't-Türk'ü ise ilk Türkçe ansiklopedik sözlüktür."
+        },
+        {
+          "title": "Büyük Selçuklu Devleti ve Malazgirt",
+          "keywords": ["selçuklu", "malazgirt", "alparslan", "tuğrul", "dandanakan", "ikta", "nizamiye"],
+          "summary": "Büyük Selçuklular 1040 Dandanakan ile yükselmiş, 1071 Malazgirt Zaferi ile Anadolu'nun Türkleşmesini başlatmıştır.",
+          "detailed_explanation": "Tuğrul ve Çağrı Beylerin liderliğinde gelişen Büyük Selçuklular, 1055 Bağdat Seferi ile Halifeyi Büveyhoğullarından kurtarmış, Sultan Alparslan ise 1071'de Bizans'ı Malazgirt'te yenerek Anadolu'da ilk Türk beyliklerinin (Saltuklular, Mengücekliler, Danişmentliler, Artuklular, Çaka Beyliği) kurulmasının önünü açmıştır."
+        }
+      ]
+    },
+    {
+      "id": "osmanli_tarihi",
+      "title": "Osmanlı Tarihi (Kuruluş, Yükselme ve Dönemler)",
+      "intent": "osmanli_tarihi",
+      "keywords": [
+        "osmanlı", "osman bey", "orhan bey", "söğüt", "domaniç", "bursa", "edirne", "fetih",
+        "fatih", "istanbul", "kanuni", "yavuz", "çaldıran", "mercimek", "ridaniye", "mohaç",
+        "preveze", "karlofça", "pasarofça", "lale devri", "tanzimat", "ıslahat", "meşrutiyet",
+        "duraklama", "gerileme", "dağılma", "kuruluş", "yükselme", "koyunhisar", "kosova", "niğbolu", "varna"
+      ],
+      "summary": "Osmanlı Beyliği'nin 13. yüzyıl sonlarında Söğüt ve Domaniç'te kuruluşundan, imparatorluğa dönüşmesine, ıslahat hareketlerine ve 20. yüzyıl başındaki dağılma sürecine kadar olan siyasi tarihidir.",
+      "detailed_explanation": "Osmanlı Beyliği, 13. yüzyılın sonlarında Anadolu'nun kuzeybatısında Söğüt ve Domaniç çevresinde ortaya çıkmıştır. Bizans sınırında (uç beyliği) bulunması, gaza ve cihat anlayışı, Anadolu beylikleriyle başlangıçta iyi geçinmesi ve uygulanan iskan ile istimalet (hoşgörü) politikası hızlı büyümesini sağlamıştır. Orhan Bey döneminde ilk düzenli ordu (Yaya ve Müsellem), divan teşkilatı ve Bursa'nın başkent yapılması gerçekleşti. I. Murat döneminde Rumeli'ye geçiş hızlandı, Edirne başkent oldu. Fatih Sultan Mehmet 1453'te İstanbul'u fethederek Orta Çağ'ı kapatıp Yeni Çağ'ı açtı. Yavuz Sultan Selim döneminde Memlükler yıkılarak halifelik Osmanlı'ya geçti. Kanuni Sultan Süleyman döneminde ise devlet en geniş sınırlarına ve zirve gücüne ulaştı. 1699 Karlofça Antlaşması ile ilk kez büyük toprak kaybı yaşandı; 19. yüzyılda Tanzimat (1839), Islahat (1856) ve I.-II. Meşrutiyet (1876-1908) ile dağılma önlenmeye çalışıldı.",
+      "key_points": [
+        "Osmanlı Beyliği Söğüt ve Domaniç bölgesinde Bizans sınırında kurulmuştur.",
+        "Bizans ile yapılan ilk savaş 1302 Koyunhisar (Bafeus) Savaşı'dır.",
+        "1453 İstanbul'un Fethi ile Osmanlı Devleti imparatorluk niteliği kazanmıştır.",
+        "1699 Karlofça Antlaşması Gerileme Dönemi'nin başlangıcı sayılır.",
+        "1839 Tanzimat Fermanı ile anayasal ve hukuki yenileşme süreci başlamıştır."
+      ],
+      "subtopics": [
+        {
+          "title": "Osmanlı Kuruluş Dönemi (1299–1453)",
+          "keywords": ["kuruluş", "kuruldu", "nasıl kuruldu", "söğüt", "domaniç", "osman bey", "orhan bey", "koyunhisar", "ankara savaşı", "fetret"],
+          "summary": "Osmanlı Beyliği, 13. yüzyılın sonlarında Söğüt ve Domaniç çevresinde ortaya çıkmış; coğrafi konumu ve iskan politikasıyla kısa sürede Balkanlar'a yayılmıştır.",
+          "detailed_explanation": "Osmanlı Beyliği'nin büyümesinde Bizans sınırında bulunması, Bizans'taki taht kavgaları, Ahilerin desteği, gaza anlayışı ve Rumeli'de uygulanan iskan (yerleştirme) ile istimalet (hoşgörü) politikaları etkili olmuştur. 1402 Ankara Savaşı sonrası 11 yıllık Fetret Devri yaşanmış, Çelebi Mehmet (I. Mehmet) devleti yeniden toparladığı için 'ikinci kurucu' sayılmıştır."
+        },
+        {
+          "title": "Osmanlı Yükselme Dönemi ve İstanbul'un Fethi",
+          "keywords": ["yükselme", "fatih", "istanbul", "1453", "yavuz", "kanuni", "mohaç", "preveze", "halifelik"],
+          "summary": "II. Mehmet'in 1453'te İstanbul'u fethiyle başlayan Yükselme Dönemi, Yavuz ve Kanuni dönemlerinde üç kıtaya yayılan güçle zirveye ulaşmıştır.",
+          "detailed_explanation": "Fatih Sultan Mehmet 1453'te İstanbul'u fethederek ticaret yollarının kontrolünü sağlamış ve Kanunname-i Ali Osman'ı hazırlatmıştır. Yavuz Sultan Selim 1514 Çaldıran, 1516 Mercidabık ve 1517 Ridaniye zaferleriyle Doğu güvenliğini sağlayıp halifeliği Osmanlı'ya geçirmiştir. Kanuni döneminde 1526 Mohaç Zaferi ve 1538 Preveze Deniz Zaferi ile karada ve Akdeniz'de üstünlük sağlanmıştır."
+        },
+        {
+          "title": "Osmanlı Dağılma Dönemi ve Islahatlar (19. Yüzyıl)",
+          "keywords": ["tanzimat", "ıslahat", "meşrutiyet", "sened-i ittifak", "kanun-i esasi", "dağılma", "lale devri"],
+          "summary": "19. yüzyılda milliyetçilik akımına ve toprak kayıplarına karşı Sened-i İttifak, Tanzimat, Islahat ve Meşrutiyet adımları atılmıştır.",
+          "detailed_explanation": "1808 Sened-i İttifak ile padişahın yetkileri ilk kez sınırlandırıldı. 1839 Tanzimat Fermanı kanun üstünlüğünü benimsedi. 1856 Islahat Fermanı gayrimüslimlere geniş haklar tanıdı. 1876'da I. Meşrutiyet ve Türk tarihinin ilk anayasası olan Kanun-i Esasi ilan edildi; 1908'de II. Meşrutiyet ile yeniden parlamenter sisteme geçildi."
+        }
+      ]
+    },
+    {
+      "id": "osmanli_kultur_medeniyet",
+      "title": "Osmanlı Kültür ve Medeniyeti",
+      "intent": "osmanli_tarihi",
+      "keywords": [
+        "divan-ı hümayun", "divan", "sadrazam", "veziriazam", "kazasker", "defterdar", "nişancı",
+        "şeyhülislam", "tımar", "dirlik", "devşirme", "yeniçeri", "kapıkulu", "eyalet", "sancak",
+        "millet sistemi", "lonca", "vakıf", "mimar sinan", "enderun", "medrese", "seyfiye", "ilmiye", "kalemiye"
+      ],
+      "summary": "Osmanlı Devleti'nin merkezi ve taşra yönetimi, divan teşkilatı, tımar ve devşirme sistemleri, ordu, hukuk, ekonomi ve eğitim yapısını inceler.",
+      "detailed_explanation": "Osmanlı devlet yönetiminde en yüksek karar organı Divan-ı Hümayun'du. Yönetim sınıfları Seyfiye (askerî ve idari: sadrazam, vezirler, kaptan-ı derya), İlmiye (din, eğitim, hukuk: şeyhülislam, kazasker, kadı) ve Kalemiye (bürokrasi ve maliye: defterdar, nişancı, reisülküttab) olarak üçe ayrılırdı. Toprak sisteminin temeli Miri Arazi içindeki Dirlik (Has, Zeamet, Tımar) sistemine dayanıyordu; Tımar sistemi hem üretimi süreklileştirir hem de hazineden para çıkmadan Tımarlı Sipahi ordusunu beslerdi. Merkez ordusunun (Kapıkulu) temelini ise Devşirme sistemiyle yetiştirilen Yeniçeriler oluştururdu. Toplum din ve mezhep esasına göre 'Millet Sistemi' ile örgütlenmişti.",
+      "key_points": [
+        "Divan-ı Hümayun Fatih döneminden itibaren Sadrazam başkanlığında toplanmaya başlamıştır.",
+        "Tımar sistemi ile tarımsal üretim, taşra güvenliği ve asker yetiştirilmesi birlikte sağlanmıştır.",
+        "Enderun Mektebi devlet adamı yetiştiren saray okuludur.",
+        "Nişancı, padişahın fermanlarına tuğra çeker ve dirlik kayıtlarını tutardı.",
+        "Lonca teşkilatı esnafın kalite, fiyat (narh) ve mesleki eğitimini düzenlerdi."
+      ],
+      "subtopics": [
+        {
+          "title": "Divan-ı Hümayun ve Yönetim Sınıfları",
+          "keywords": ["divan-ı hümayun", "seyfiye", "ilmiye", "kalemiye", "sadrazam", "nişancı", "kazasker", "defterdar"],
+          "summary": "Divan-ı Hümayun devlet işlerinin görüşüldüğü yüksek kurul olup Seyfiye, İlmiye ve Kalemiye sınıflarından oluşurdu.",
+          "detailed_explanation": "Orhan Bey döneminde kurulan Divan-ı Hümayun, Fatih dönemine kadar padişah, sonrasında ise sadrazam başkanlığında toplanmıştır. II. Mahmud döneminde kaldırılarak yerine nazırlıklar (bakanlıklar) kurulmuştur."
+        },
+        {
+          "title": "Tımar (Dirlik) ve Devşirme Sistemi",
+          "keywords": ["tımar", "dirlik", "devşirme", "yeniçeri", "kapıkulu", "sipahi"],
+          "summary": "Tımar sistemi taşra ordusunu ve üretimi sağlarken, Devşirme sistemi merkezdeki Kapıkulu ve Enderun ihtiyacını karşılardı.",
+          "detailed_explanation": "Tımar sisteminde toprağın mülkiyeti devlete, kullanım hakkı köylüye, vergi toplama hakkı ise hizmet karşılığı görevlilere verilirdi. Devşirme sisteminde ise Hristiyan tebaanın seçilen çocukları Türk-İslam terbiyesiyle yetiştirilerek Yeniçeri Ocağı'na veya Enderun'a alınırdı."
+        }
+      ]
+    },
+    {
+      "id": "kurtulus_savasi",
+      "title": "Kurtuluş Savaşı (Hazırlık ve Cepheler Dönemi)",
+      "intent": "inkilap_tarihi",
+      "keywords": [
+        "kurtuluş savaşı", "milli mücadele", "mondros", "samsun", "19 mayıs", "havza", "amasya",
+        "erzurum", "sivas", "misak-ı milli", "tbmm", "sevr", "inönü", "sakarya", "büyük taarruz",
+        "başkomutanlık", "mudanya", "lozan", "kuva-yı milliye", "tekalif-i milliye", "gümrü", "kars"
+      ],
+      "summary": "19 Mayıs 1919'da Mustafa Kemal'in Samsun'a çıkışıyla başlayan Milli Mücadele'nin kongreler, TBMM'nin açılışı, cephe savaşları, Mudanya ve Lozan sürecini kapsar.",
+      "detailed_explanation": "30 Ekim 1918 Mondros Ateşkes Antlaşması sonrası başlayan işgallere karşı ilk silahlı direniş Kuva-yı Milliye ile başladı. Mustafa Kemal Paşa'nın 19 Mayıs 1919'da Samsun'a çıkmasıyla Milli Mücadele resmen başladı. Havza Genelgesi ile işgaller protesto edildi; Amasya Genelgesi'nde Milli Mücadele'nin amacı, gerekçesi ve yöntemi ('Milletin bağımsızlığını yine milletin azim ve kararı kurtaracaktır') belirlendi. Erzurum Kongresi'nde ilk kez milli sınırlardan ve manda-himayenin reddedileceğinden söz edildi. Sivas Kongresi'nde tüm cemiyetler Anadolu ve Rumeli Müdafaa-i Hukuk Cemiyeti adıyla birleştirildi. 23 Nisan 1920'de TBMM açıldı. Doğu Cephesi'nde Kazım Karabekir komutasında Gümrü Antlaşması, Güney Cephesi'nde halk direnişi sonrası Ankara Antlaşması imzalandı. Batı Cephesi'nde I. ve II. İnönü, Kütahya-Eskişehir, Sakarya Meydan Muharebesi ve 26-30 Ağustos 1922 Büyük Taarruz zaferleriyle düşman yurttan atıldı; Mudanya Ateşkesi ve 24 Temmuz 1923 Lozan Barış Antlaşması ile yeni Türk devletinin bağımsızlığı tüm dünyaya kabul ettirildi.",
+      "key_points": [
+        "Amasya Genelgesi Milli Mücadele'nin programını ve ihtilal bildirisini ortaya koymuştur.",
+        "Erzurum Kongresi toplanış bakımından bölgesel, aldığı kararlar bakımından ulusaldır.",
+        "TBMM'yi tanıyan ilk devlet Gümrü Antlaşması ile Ermenistan olmuştur.",
+        "Sakarya Savaşı sonrasında Mustafa Kemal'e Gazi unvanı ve Mareşallik rütbesi verilmiştir.",
+        "Lozan Barış Antlaşması ile kapitülasyonlar kesin olarak kaldırılmıştır."
+      ],
+      "subtopics": [
+        {
+          "title": "Genelgeler ve Kongreler Dönemi",
+          "keywords": ["havza", "amasya", "erzurum", "sivas", "misak-ı milli", "manda", "temsil heyeti"],
+          "summary": "Havza ve Amasya genelgeleri ile Erzurum ve Sivas kongreleri ulusal egemenlik ve tam bağımsızlık ilkelerini şekillendirmiştir.",
+          "detailed_explanation": "Amasya Genelgesi'nde ilk kez ulusal egemenliğe vurgu yapılmıştır. Erzurum Kongresi'nde Temsil Heyeti oluşturulmuş, Sivas Kongresi'nde bu heyet tüm yurdu temsil eder hale getirilmiş ve İrade-i Milliye gazetesi çıkarılmıştır. Son Osmanlı Mebusan Meclisi'nde ise 28 Ocak 1920'de Misak-ı Milli kabul edilmiştir."
+        },
+        {
+          "title": "Batı Cephesi, Sakarya, Büyük Taarruz ve Lozan",
+          "keywords": ["inönü", "sakarya", "büyük taarruz", "mudanya", "lozan", "tekalif-i milliye", "başkomutanlık"],
+          "summary": "Düzenli ordunun Batı Cephesi'nde kazandığı zaferler Mudanya Ateşkesi ve Lozan Barış Antlaşması ile sonuçlanmıştır.",
+          "detailed_explanation": "Kütahya-Eskişehir savaşlarından sonra Mustafa Kemal Başkomutanlık yetkisiyle Tekalif-i Milliye Emirlerini yayınladı. 22 gün 22 gece süren Sakarya Meydan Muharebesi ile Türk ordusunun geri çekilişi sona erdi. 26 Ağustos 1922'de başlayan Büyük Taarruz ile 9 Eylül'de İzmir kurtarıldı. 11 Ekim 1922 Mudanya Ateşkesi ile Doğu Trakya ve İstanbul savaşsız kurtarıldı, 24 Temmuz 1923 Lozan Barış Antlaşması ile tam bağımsızlık tescillendi."
+        }
+      ]
+    },
+    {
+      "id": "ataturk_ilke_inkilap",
+      "title": "Atatürk İlke ve İnkılapları",
+      "intent": "inkilap_tarihi",
+      "keywords": [
+        "atatürk ilke", "inkılap", "cumhuriyetçilik", "milliyetçilik", "halkçılık", "devletçilik",
+        "laiklik", "inkılapçılık", "saltanat", "halifelik", "tevhid-i tedrisat", "medeni kanun",
+        "harf inkılabı", "şapka", "soyadı", "kadın hakları", "seçme seçilme", "ttk", "tdk", "kabotaj"
+      ],
+      "summary": "Atatürk'ün 6 temel ilkesini (Cumhuriyetçilik, Milliyetçilik, Halkçılık, Devletçilik, Laiklik, İnkılapçılık) ve siyasi, hukuki, eğitim, kültür ile ekonomi alanındaki inkılapları içerir.",
+      "detailed_explanation": "Atatürk ilkeleri 1937 yılında 1924 Anayasası'na eklenmiştir. Cumhuriyetçilik ulusal egemenliği ve seçimi esas alır (Saltanatın kaldırılması, Cumhuriyetin ilanı, kadınlara siyasi haklar). Milliyetçilik ulusal birlik ve kültürel bağımsızlığı hedefler (TTK, TDK, Kabotaj Kanunu). Halkçılık eşitliği ve sınıf ayrımı olmamasını savunur (Aşar vergisinin kaldırılması, Soyadı Kanunu, Medeni Kanun). Devletçilik özel sektörün yetersiz kaldığı alanlarda devlet eliyle kalkınmayı öngörür (Beş Yıllık Sanayi Planları, Sümerbank). Laiklik din ve devlet işlerinin ayrılması ile akıl-bilim rehberliğini benimser (Halifeliğin kaldırılması, Tevhid-i Tedrisat, Medeni Kanun). İnkılapçılık ise çağın gereklerine göre sürekli yenilenmeyi ifade eder.",
+      "key_points": [
+        "1 Kasım 1922'de Saltanat kaldırılarak ulusal egemenlik önündeki en büyük engel aşıldı.",
+        "3 Mart 1924'te Halifelik kaldırıldı, Tevhid-i Tedrisat Kanunu ile eğitim birleştirildi.",
+        "1926 Türk Medeni Kanunu ile aile, miras ve borçlar hukukunda kadın-erkek eşitliği sağlandı.",
+        "1928 Harf İnkılabı ile yeni Türk alfabesi kabul edildi ve Millet Mektepleri açıldı.",
+        "Türk kadınına 1930'da belediye, 1933'te muhtarlık, 1934'te milletvekili seçme ve seçilme hakkı verildi."
+      ],
+      "subtopics": [
+        {
+          "title": "Atatürk İlkeleri",
+          "keywords": ["cumhuriyetçilik", "milliyetçilik", "halkçılık", "devletçilik", "laiklik", "inkılapçılık"],
+          "summary": "Atatürk'ün 6 temel ilkesi birbirini tamamlayan ve Türkiye Cumhuriyeti'ni çağdaş uygarlık seviyesine çıkarmayı amaçlayan esaslardır.",
+          "detailed_explanation": "Cumhuriyetçilik ve Laiklik değişmez yönetim esaslarını kurarken; Halkçılık eşitliği, Milliyetçilik ulusal bütünlüğü, Devletçilik planlı ekonomik kalkınmayı, İnkılapçılık ise durağanlığa karşı sürekli çağdaşlaşmayı temsil eder."
+        },
+        {
+          "title": "Hukuk, Eğitim ve Toplumsal İnkılaplar",
+          "keywords": ["medeni kanun", "tevhid-i tedrisat", "harf", "soyadı", "aşar", "kabotaj", "kadın"],
+          "summary": "Tevhid-i Tedrisat, Türk Medeni Kanunu, Harf İnkılabı ve Soyadı Kanunu toplumsal modernleşmenin temel adımlarıdır.",
+          "detailed_explanation": "3 Mart 1924'te çıkarılan Tevhid-i Tedrisat Kanunu tüm okulları Milli Eğitim Bakanlığı'na bağladı. 1926 Medeni Kanunu ile tek eşlilik, resmi nikah ve eşit miras hakkı getirildi. 1 Temmuz 1926 Kabotaj Kanunu ile Türk karasularında deniz işletme hakkı Türk vatandaşlarına verildi."
+        }
+      ]
+    },
+    {
+      "id": "cumhuriyet_donemi",
+      "title": "Cumhuriyet Dönemi İç ve Dış Politika",
+      "intent": "cumhuriyet_tarihi",
+      "keywords": [
+        "cumhuriyet dönemi", "cumhuriyetin ilanı", "29 ekim", "terakkiperver", "serbest cumhuriyet",
+        "şeyh sait", "menemen", "izmir suikastı", "çok partili", "demokrat parti", "montrö", "boğazlar",
+        "hatay", "sadabat", "balkan antantı", "milletler cemiyeti", "nüfus mübadelesi", "musul", "ankara antlaşması"
+      ],
+      "summary": "29 Ekim 1923'te Cumhuriyet'in ilanından Atatürk dönemi iç ve dış politikasına, ardından 1945 sonrası çok partili yaşama geçiş sürecine kadar olan gelişmeleri kapsar.",
+      "detailed_explanation": "29 Ekim 1923'te Cumhuriyet'in ilanıyla rejim tartışmaları sona erdi ve kabine sistemine geçildi. Çok partili hayata geçiş denemeleri kapsamında 1924'te Terakkiperver Cumhuriyet Fırkası ve 1930'da Serbest Cumhuriyet Fırkası kuruldu; ancak Şeyh Sait İsyanı ve Menemen Olayı gibi gelişmeler nedeniyle kesintisiz çok partili yaşam 1946'da Demokrat Parti'nin kurulmasıyla yerleşti. Dış politikada 'Yurtta sulh, cihanda sulh' ilkesi doğrultusunda 1932'de Milletler Cemiyeti'ne girildi, 1934'te Balkan Antantı ve 1937'de Sadabat Paktı imzalandı. 1936 Montrö Boğazlar Sözleşmesi ile Boğazlarda tam Türk egemenliği sağlandı; 1939'da Hatay anavatana katıldı.",
+      "key_points": [
+        "29 Ekim 1923'te Cumhuriyet ilan edildi ve Mustafa Kemal ilk Cumhurbaşkanı seçildi.",
+        "Türkiye Cumhuriyeti'nin ilk muhalefet partisi Terakkiperver Cumhuriyet Fırkası'dır (1924).",
+        "1926 Ankara Antlaşması ile Musul sorunu Türkiye aleyhine (Irak'a bırakılarak) sonuçlandı.",
+        "1936 Montrö Boğazlar Sözleşmesi ile Boğazlar Komisyonu kaldırıldı ve egemenlik Türkiye'ye geçti.",
+        "Hatay Meclisi 1939'da Türkiye'ye katılma kararı aldı."
+      ],
+      "subtopics": [
+        {
+          "title": "Çok Partili Hayata Geçiş Denemeleri",
+          "keywords": ["terakkiperver", "serbest cumhuriyet", "çok partili", "demokrat parti", "şeyh sait", "menemen"],
+          "summary": "Cumhuriyetin ilk yıllarındaki Terakkiperver ve Serbest Cumhuriyet Fırkası denemelerinin ardından 1946'da kalıcı çok partili hayata geçilmiştir.",
+          "detailed_explanation": "1924'te Kazım Karabekir ve arkadaşlarının kurduğu Terakkiperver Cumhuriyet Fırkası Şeyh Sait İsyanı sonrası kapatıldı. 1930'da Fethi Okyar'ın kurduğu Serbest Cumhuriyet Fırkası ise rejim karşıtı odakların toplanması üzerine kendi kendini feshetti. 1945'te Milli Kalkınma Partisi ve 1946'da Demokrat Parti'nin kurulmasıyla çok partili hayat kalıcı hale geldi."
+        },
+        {
+          "title": "Atatürk Dönemi Dış Politika (1923–1938)",
+          "keywords": ["montrö", "hatay", "balkan antantı", "sadabat", "milletler cemiyeti", "musul", "mübadele"],
+          "summary": "Lozan'dan kalan sorunların çözümü ve II. Dünya Savaşı öncesi bölgesel barış ittifaklarının kurulması dönemin temel dış politika çizgisidir.",
+          "detailed_explanation": "1930'da Yunanistan ile Nüfus Mübadelesi sorunu çözüldü. 1934 Balkan Antantı (Türkiye, Yunanistan, Yugoslavya, Romanya) batı sınırlarını, 1937 Sadabat Paktı (Türkiye, İran, Irak, Afganistan) doğu sınırlarını güvenceye aldı. 1936 Montrö ile Boğazlar üzerindeki kısıtlamalar kalktı."
+        }
+      ]
+    },
+    {
+      "id": "cagdas_turk_dunya",
+      "title": "Çağdaş Türk ve Dünya Tarihi",
+      "intent": "tarih_konusu",
+      "keywords": [
+        "çağdaş", "ii. dünya savaşı", "ikinci dünya", "soğuk savaş", "nato", "varşova", "marshall",
+        "truman", "kore savaşı", "kıbrıs", "yumuşama", "küreselleşme", "sovyetler", "sscb",
+        "bağlantısızlar", "avrupa birliği", "27 mayıs", "12 eylül", "basmacı", "enver paşa"
+      ],
+      "summary": "20. yüzyıl başından günümüze iki dünya savaşı arası dönem, II. Dünya Savaşı, Soğuk Savaş, Yumuşama (Detant) dönemi ve Türkiye'deki etkilerini inceler.",
+      "detailed_explanation": "1929 Dünya Ekonomik Bunalımı (Kara Perşembe), Almanya ve İtalya'daki totaliter rejimlerin güçlenmesine ve II. Dünya Savaşı'na (1939–1945) zemin hazırladı. Türkiye II. Dünya Savaşı'nda aktif savaş dışında kalarak denge siyaseti izledi, 1945'te Birleşmiş Milletler'e kurucu üye olabilmek için Mihver devletlere kağıt üzerinde savaş ilan etti. Soğuk Savaş döneminde ABD'nin Truman Doktrini ve Marshall Planı'ndan yararlanıldı; 1950 Kore Savaşı'na asker gönderildikten sonra Türkiye 1952'de NATO'ya üye oldu. Yumuşama döneminde Kıbrıs meselesi öne çıktı ve 1974 Kıbrıs Barış Harekatı gerçekleştirildi. 1991'de SSCB'nin dağılmasıyla Soğuk Savaş sona erdi ve Orta Asya Türk Cumhuriyetleri bağımsızlıklarını kazandı.",
+      "key_points": [
+        "Türkiye, II. Dünya Savaşı sürecinde Mihver ve Müttefik bloklara karşı denge siyaseti izlemiştir.",
+        "Türkiye 1952 yılında Yunanistan ile birlikte NATO'ya üye olmuştur.",
+        "Bandung Konferansı (1955) Bağlantısızlar Hareketi'nin temelini atmıştır.",
+        "1974 Kıbrıs Barış Harekatı ile Kıbrıs'taki Türk nüfusunun güvenliği sağlanmıştır.",
+        "1991'de SSCB'nin dağılmasıyla Azerbaycan, Kazakistan, Özbekistan, Türkmenistan ve Kırgızistan bağımsız oldu."
+      ],
+      "subtopics": [
+        {
+          "title": "II. Dünya Savaşı ve Türkiye'nin Politikası",
+          "keywords": ["ii. dünya savaşı", "ikinci dünya", "mihver", "müttefik", "ismet inönü", "varlık vergisi", "san francisco"],
+          "summary": "Türkiye, II. Dünya Savaşı boyunca toprak bütünlüğünü korumak adına savaş dışı kalma ve denge politikası izlemiştir.",
+          "detailed_explanation": "İsmet İnönü yönetimindeki Türkiye, ekonomik tedbirler kapsamında Milli Korunma Kanunu ve Varlık Vergisi'ni uyguladı; Kahire ve Adana görüşmelerinde müttefiklerin savaşa girme baskısını dengeledi ve 1945 San Francisco Konferansı ile BM'nin kurucu üyeleri arasında yer aldı."
+        },
+        {
+          "title": "Soğuk Savaş, NATO ve Kıbrıs Meselesi",
+          "keywords": ["soğuk savaş", "nato", "marshall", "truman", "kore", "kıbrıs", "1974", "sscb"],
+          "summary": "II. Dünya Savaşı sonrası ABD-SSCB rekabetinde Türkiye Batı bloğunda yer almış, 1952'de NATO'ya girmiş ve Kıbrıs sorununda aktif tutum almıştır.",
+          "detailed_explanation": "Truman Doktrini ve Marshall Planı ile ABD yardımı alan Türkiye, Kore Savaşı'na tugay gönderdi ve 1952'de NATO'ya katıldı. 1960'larda Kıbrıs'taki EOKA saldırıları sonrası 1974'te Bülent Ecevit başbakanlığında Kıbrıs Barış Harekatı düzenlendi."
+        }
+      ]
+    }
+  ]
+}

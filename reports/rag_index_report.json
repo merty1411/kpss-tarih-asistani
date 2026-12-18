@@ -1,0 +1,19 @@
+{
+  "total_chunks": 11180,
+  "embedding_dim": 384,
+  "embedding_model": "intfloat/multilingual-e5-small (yerel önbellek)",
+  "tier_counts": {
+    "1": 193,
+    "3": 2391,
+    "2": 8596
+  },
+  "source_counts": {
+    "KPSS Müfredat Bilgi Havuzu": 193,
+    "TQuAD": 2710,
+    "TurHistQuAD": 643,
+    "Nutuk Q&A": 7634
+  },
+  "faiss_index_size_kb": 16770.0,
+  "chunks_file_size_kb": 2541.1,
+  "build_seconds": 97.1
+}

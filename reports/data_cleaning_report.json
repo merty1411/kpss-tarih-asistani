@@ -1,0 +1,41 @@
+{
+  "total_raw_records": 32385,
+  "total_external_cleaned": 22166,
+  "total_manual_supplement": 167,
+  "total_unified_records": 22333,
+  "unified_file_size_kb": 2636.0,
+  "sources": {
+    "TurHistQuAD": {
+      "origin_url": "https://huggingface.co/datasets/asparius/TurHistQuAD (Kaynak: https://github.com/okanvk/Turkish-Reading-Comprehension-Question-Answering-Dataset)",
+      "license": "MIT License (okanvk deposunda doğrulandı)",
+      "raw_loaded": 15551,
+      "non_turkish_squad_filtered": 126,
+      "empty_or_invalid_removed": 2,
+      "duplicates_removed": 9215,
+      "kept_after_cleaning": 6208
+    },
+    "Nutuk Q&A": {
+      "origin_url": "https://huggingface.co/datasets/erenfazlioglu/nutuk-soru-ve-cevaplar-veriseti",
+      "license": "Apache 2.0",
+      "raw_loaded": 7634,
+      "non_turkish_squad_filtered": 0,
+      "empty_or_invalid_removed": 0,
+      "duplicates_removed": 0,
+      "kept_after_cleaning": 7634
+    },
+    "TQuAD": {
+      "origin_url": "https://github.com/TQuad/turkish-nlp-qa-dataset",
+      "license": "Açık kaynak paylaşım (GitHub deposunda ayrı LICENSE dosyası bulunmamaktadır; TEKNOFEST 2018 yarışma veri seti)",
+      "raw_loaded": 9200,
+      "non_turkish_squad_filtered": 0,
+      "empty_or_invalid_removed": 2,
+      "duplicates_removed": 874,
+      "kept_after_cleaning": 8324
+    }
+  },
+  "notes": [
+    "TQuAD ve TurHistQuAD veri setleri arasında TEKNOFEST 2018 kaynaklı yoğun soru çakışması tespit edilip yinelenen kayıtlar ayıklandı.",
+    "TurHistQuAD içindeki SQuAD v1.1 hex-ID'li 126 adet dünya/Batı tarihi çeviri kaydı KPSS Tarih kapsamı dışında olduğu için filtrelendi.",
+    "Veri temizleme sürecinde tüm metinler Unicode NFC standardına getirildi, HTML kaçışları ve gereksiz boşluklar temizlendi."
+  ]
+}
