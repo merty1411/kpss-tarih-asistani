@@ -2,6 +2,9 @@
 
 Üniversite **Derin Öğrenme** dersi dönem projesi kapsamında geliştirilmiş; **harici yapay zekâ API'si kullanmadan** tamamen yerel ortamda (Apple Silicon M2 8 GB RAM / MPS / CPU) çalışan **KPSS Tarih Eğitim Asistanı ve Sınav Platformu**dur.
 
+- **Canlı Uygulama (Streamlit Cloud):** https://kpss-tarih-asistani.streamlit.app/
+- **GitHub Deposu:** https://github.com/merty1411/kpss-tarih-asistani
+
 > **Kesin Kısıt Uyumu:** Sistem OpenAI, Gemini, Claude veya Hugging Face Inference API'si kullanmaz. Tüm embedding, FAISS vektör araması, BM25, PyTorch BiGRU niyet sınıflandırma ve SQLite kalıcılık işlemleri yerel bilgisayarda çevrimdışı çalışır.
 
 ---
